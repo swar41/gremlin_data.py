@@ -1,0 +1,7058 @@
+[
+  {
+    "id": "wd:Q74302",
+    "eventLabel": "Polish–Ottoman War of 1633–34",
+    "startTime": "1633-01-01T00:00:00Z",
+    "locations": [
+      "Ukraine",
+      "Khotyn",
+      "Kamianets-Podilskyi"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q74623",
+    "eventLabel": "Great Turkish War",
+    "startTime": "1683-01-01T00:00:00Z",
+    "locations": [
+      "Austria"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Albanians",
+      "Serbs",
+      "Prince-Bishopric of Montenegro",
+      "Duchy of Mantua",
+      "Greeks",
+      "Holy Roman Empire",
+      "Ottoman Empire",
+      "Republic of Venice",
+      "Tsardom of Russia",
+      "Bulgarians",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q75626",
+    "eventLabel": "First Macedonian War",
+    "startTime": "-0213-01-01T00:00:00Z",
+    "locations": [
+      "Macedonia"
+    ],
+    "participants": [
+      "Aetolian League",
+      "Ancient Rome",
+      "list of Illyrians",
+      "Achaean League",
+      "Messenia",
+      "Ancient Elis",
+      "Macedonia",
+      "Sparta",
+      "Attalid dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q75665",
+    "eventLabel": "Second Macedonian War",
+    "startTime": "-0199-01-01T00:00:00Z",
+    "locations": [
+      "Greece"
+    ],
+    "participants": [
+      "Aetolian League",
+      "Ancient Rome",
+      "Kingdom of Dardania",
+      "Rhodes",
+      "Classical Athens",
+      "Macedonia",
+      "Attalid dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q75756",
+    "eventLabel": "Second Congo War",
+    "startTime": "1998-08-02T00:00:00Z",
+    "locations": [
+      "Democratic Republic of the Congo"
+    ],
+    "participants": [
+      "Union of Congolese Patriots",
+      "Forces for Renewal",
+      "Movement for the Liberation of the Congo",
+      "Lord's Resistance Army",
+      "Democratic Republic of the Congo",
+      "Banyamulenge",
+      "Namibia",
+      "Rwanda",
+      "Uganda",
+      "Democratic Forces for the Liberation of Rwanda",
+      "National Liberation Front",
+      "Rally for Congolese Democracy–Goma",
+      "Angola",
+      "National Union for the Total Independence of Angola",
+      "Sudan",
+      "Zimbabwe",
+      "Chad",
+      "Rally for Congolese Democracy",
+      "National Council for the Defense of Democracy–Forces for the Defense of Democracy",
+      "Burundi"
+    ]
+  },
+  {
+    "id": "wd:Q6271",
+    "eventLabel": "Second Punic War",
+    "startTime": "-0217-01-01T00:00:00Z",
+    "locations": [
+      "Africa",
+      "Roman Italy",
+      "Hispania",
+      "Empúries",
+      "Mediterranean Sea",
+      "Ancient Greece"
+    ],
+    "participants": [
+      "Roman Republic",
+      "Kingdom of Numidia",
+      "Aetolian League",
+      "Lucius Aemilius Paullus",
+      "Ancient Carthage",
+      "Publius Cornelius Scipio",
+      "Iberians",
+      "Pergamon",
+      "Quintus Fabius Maximus Verrucosus",
+      "Gaius Terentius Varro",
+      "Macedonia",
+      "Scipio Africanus",
+      "Masaesyli",
+      "Hannibal",
+      "Maesulians",
+      "Syracuse"
+    ]
+  },
+  {
+    "id": "wd:Q6286",
+    "eventLabel": "First Punic War",
+    "startTime": "-0263-01-01T00:00:00Z",
+    "locations": [
+      "Mediterranean Sea"
+    ],
+    "participants": [
+      "Roman Republic",
+      "tyrant of Syracuse",
+      "Ancient Carthage"
+    ]
+  },
+  {
+    "id": "wd:Q6334",
+    "eventLabel": "Third Punic War",
+    "startTime": "-0148-01-01T00:00:00Z",
+    "locations": [
+      "Tunisia"
+    ],
+    "participants": [
+      "Ancient Carthage",
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q6683",
+    "eventLabel": "Mexican-American War",
+    "startTime": "1846-04-24T00:00:00Z",
+    "locations": [
+      "Mexico"
+    ],
+    "participants": [
+      "Second Federal Republic of Mexico",
+      "California Republic",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q8663",
+    "eventLabel": "Korean War",
+    "startTime": "1950-06-25T00:00:00Z",
+    "locations": [
+      "Sea of Japan",
+      "Korea Strait",
+      "Korean Peninsula"
+    ],
+    "participants": [
+      "Greece",
+      "South Korea",
+      "Netherlands",
+      "Thailand",
+      "Colombia",
+      "France",
+      "North Korea",
+      "Philippines",
+      "People's Republic of China",
+      "Soviet Union",
+      "United States",
+      "Ethiopia",
+      "South Africa",
+      "United Kingdom",
+      "Australia",
+      "Canada",
+      "Turkey",
+      "Luxembourg",
+      "New Zealand",
+      "Belgium"
+    ]
+  },
+  {
+    "id": "wd:Q12551",
+    "eventLabel": "Hundred Years' War",
+    "startTime": "1337-06-01T00:00:00Z",
+    "locations": [
+      "France"
+    ],
+    "participants": [
+      "Kingdom of France",
+      "Kingdom of England"
+    ]
+  },
+  {
+    "id": "wd:Q12583",
+    "eventLabel": "Spanish–American War",
+    "startTime": "1898-04-25T00:00:00Z",
+    "locations": [
+      "Caribbean Sea"
+    ],
+    "participants": [
+      "Republic of Cuba",
+      "Spain under the Restoration",
+      "Revolutionary Government of the Philippines",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q18817",
+    "eventLabel": "War of the First Coalition",
+    "startTime": "1792-04-20T00:00:00Z",
+    "locations": [
+      "Caribbean",
+      "Western Europe"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q25857",
+    "eventLabel": "War of Devolution",
+    "startTime": "1667-05-24T00:00:00Z",
+    "locations": [
+      "Franche-Comté",
+      "Dutch Republic"
+    ],
+    "participants": [
+      "Hispanic Monarchy",
+      "Kingdom of France"
+    ]
+  },
+  {
+    "id": "wd:Q26013",
+    "eventLabel": "War of 1812",
+    "startTime": "1812-06-18T00:00:00Z",
+    "locations": [
+      "Pacific Ocean",
+      "North America",
+      "Atlantic Ocean"
+    ],
+    "participants": [
+      "Ojibwe",
+      "Shawnee",
+      "United States",
+      "Muscogee",
+      "United Kingdom of Great Britain and Ireland",
+      "Cherokee",
+      "Tecumseh's Confederacy",
+      "Choctaw",
+      "The Canadas"
+    ]
+  },
+  {
+    "id": "wd:Q26749",
+    "eventLabel": "War of the Second Coalition",
+    "startTime": "1798-06-28T00:00:00Z",
+    "locations": [
+      "Southern Germany",
+      "Italian Peninsula",
+      "Caribbean Sea",
+      "Mediterranean Sea",
+      "Middle East",
+      "Switzerland"
+    ],
+    "participants": [
+      "Hospitaller Malta",
+      "Kingdom of Sardinia",
+      "Kingdom of Portugal",
+      "Grand Duchy of Tuscany",
+      "United Kingdom of Great Britain and Ireland",
+      "French First Republic",
+      "Helvetic Republic",
+      "Russian Empire",
+      "Cisalpine Republic",
+      "Holy Roman Empire",
+      "Ottoman Empire",
+      "Batavian Republic",
+      "Kingdom of Naples",
+      "Ligurian Republic",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q28365",
+    "eventLabel": "Lamian War",
+    "startTime": "-0322-01-01T00:00:00Z",
+    "locations": [
+      "Greece"
+    ],
+    "participants": [
+      "Aetolian League",
+      "Amphissa",
+      "Thessaly",
+      "Boeotia",
+      "Argos",
+      "Locris",
+      "Classical Athens",
+      "Macedonia",
+      "Phocis"
+    ]
+  },
+  {
+    "id": "wd:Q29122",
+    "eventLabel": "First Anglo-Burmese War",
+    "startTime": "1824-03-05T00:00:00Z",
+    "locations": [
+      "Myanmar"
+    ],
+    "participants": [
+      "Konbaung dynasty",
+      "Rattanakosin Kingdom",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q29242",
+    "eventLabel": "Georgian–Ossetian conflict",
+    "startTime": "1989-11-10T00:00:00Z",
+    "locations": [
+      "South Ossetia"
+    ],
+    "participants": [
+      "Georgians",
+      "Ossetians"
+    ]
+  },
+  {
+    "id": "wd:Q29269",
+    "eventLabel": "First Chechen War",
+    "startTime": "1994-12-11T00:00:00Z",
+    "locations": [
+      "Ingushetia",
+      "Stavropol Krai",
+      "Chechnya",
+      "Dagestan"
+    ],
+    "participants": [
+      "Yevgeny Rodionov",
+      "Anatoly Kulikov",
+      "Boris Yeltsin",
+      "Shamil Basayev",
+      "Aslan Maskhadov",
+      "Pavel Grachev",
+      "Russia",
+      "Ibn al-Khattab",
+      "Mujahideen in Chechnya",
+      "Chechen Republic of Ichkeria",
+      "Gennady Troshev",
+      "Dzhokhar Dudayev"
+    ]
+  },
+  {
+    "id": "wd:Q31301",
+    "eventLabel": "Anglo-Turkish War",
+    "startTime": "1807-01-01T00:00:00Z",
+    "locations": [
+      "Dardanelles"
+    ],
+    "participants": [
+      "British Empire",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q31307",
+    "eventLabel": "Burmese–Siamese War of 1765–1767",
+    "startTime": "1765-08-23T00:00:00Z",
+    "locations": [
+      "Tanintharyi Region"
+    ],
+    "participants": [
+      "Konbaung dynasty",
+      "Ayutthaya Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q31880",
+    "eventLabel": "Castille War",
+    "startTime": "1578-04-26T00:00:00Z",
+    "locations": [
+      "Q13887",
+      "Borneo",
+      "Mindanao"
+    ],
+    "participants": [
+      "Bruneian Sultanate",
+      "Hispanic Monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q31944",
+    "eventLabel": "Mahdist War",
+    "startTime": "1881-01-01T00:00:00Z",
+    "locations": [
+      "Sudan"
+    ],
+    "participants": [
+      "Kingdom of Italy",
+      "Ethiopian Empire",
+      "Mahdist Sudan",
+      "British Empire",
+      "Congo Free State"
+    ]
+  },
+  {
+    "id": "wd:Q32929",
+    "eventLabel": "War of the Austrian Succession",
+    "startTime": "1740-12-16T00:00:00Z",
+    "locations": [
+      "Europe",
+      "India",
+      "North America"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q33143",
+    "eventLabel": "Seven Years' War",
+    "startTime": "1756-05-17T00:00:00Z",
+    "locations": [
+      "Americas",
+      "India",
+      "Philippines",
+      "Europe",
+      "West Africa"
+    ],
+    "participants": [
+      "Sultanate of Bengal",
+      "Iroquois",
+      "Kingdom of Great Britain",
+      "Brunswick-Wolfenbüttel",
+      "Kingdom of Prussia",
+      "Kingdom of Portugal",
+      "Maria Theresa of Austria",
+      "George III of Great Britain",
+      "Electorate of Saxony",
+      "Kingdom of France",
+      "George II of Great Britain",
+      "New France",
+      "Schaumburg-Lippe",
+      "Electorate of Bavaria",
+      "Habsburg monarchy",
+      "Mosquitia",
+      "Kingdom of Ireland",
+      "Swedish Empire",
+      "Spanish Empire",
+      "Mughal Empire",
+      "Russian Empire",
+      "Abenaki people",
+      "Holy Roman Empire",
+      "British America",
+      "Electorate of Hanover",
+      "Louis XV of France",
+      "Landgraviate of Hesse-Kassel"
+    ]
+  },
+  {
+    "id": "wd:Q33745",
+    "eventLabel": "Peloponnesian War",
+    "startTime": "-0430-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia",
+      "Sicily",
+      "Aegean Sea",
+      "Ancient Greece"
+    ],
+    "participants": [
+      "Achaemenid Empire",
+      "Delian League",
+      "Peloponnesian League"
+    ]
+  },
+  {
+    "id": "wd:Q34103",
+    "eventLabel": "Second Syrian War",
+    "startTime": "-0259-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": [
+      "Seleucid Empire",
+      "Ptolemaic Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q34145",
+    "eventLabel": "Third Syrian War",
+    "startTime": "-0245-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia",
+      "Syria",
+      "Aegean Sea"
+    ],
+    "participants": [
+      "Seleucid Empire",
+      "Ptolemaic Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q37643",
+    "eventLabel": "Gulf War",
+    "startTime": "1990-08-02T00:00:00Z",
+    "locations": [
+      "Israel",
+      "Kuwait",
+      "Saudi Arabia",
+      "Iraq",
+      "Arabian Peninsula"
+    ],
+    "participants": [
+      "United Kingdom",
+      "Saddam Hussein",
+      "United States",
+      "Australia",
+      "Jaber al-Ahmad al-Sabah",
+      "Kuwait",
+      "Ba'athist Iraq",
+      "Saudi Arabia",
+      "France",
+      "John Major",
+      "George H. W. Bush",
+      "Margaret Thatcher"
+    ]
+  },
+  {
+    "id": "wd:Q76118",
+    "eventLabel": "Third Macedonian War",
+    "startTime": "-0170-01-01T00:00:00Z",
+    "locations": [
+      "Illyria"
+    ],
+    "participants": [
+      "Lucius Aemilius Paullus Macedonicus",
+      "Kingdom of Numidia",
+      "Odrysian kingdom",
+      "Thessaly",
+      "Eumenes II",
+      "Ancient Rome",
+      "Aetolia",
+      "Achaean League",
+      "Epirus",
+      "Perseus of Macedon",
+      "Athamania",
+      "Macedonia",
+      "Attalid dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q80330",
+    "eventLabel": "English Civil War",
+    "startTime": "1642-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of England"
+    ],
+    "participants": [
+      "Cavalier",
+      "Oliver Cromwell",
+      "Charles I of England",
+      "Roundhead"
+    ]
+  },
+  {
+    "id": "wd:Q82664",
+    "eventLabel": "Iran–Iraq War",
+    "startTime": "1980-09-22T00:00:00Z",
+    "locations": [
+      "Iraq",
+      "Persian Gulf",
+      "Iran"
+    ],
+    "participants": [
+      "Democratic Party of Iranian Kurdistan",
+      "Islamic Supreme Council of Iraq",
+      "Kurdistan Democratic Party",
+      "People's Mojahedin Organization of Iran",
+      "Patriotic Union of Kurdistan",
+      "Iraq",
+      "Iran",
+      "Democratic Revolutionary Front for the Liberation of Arabistan",
+      "Sudan"
+    ]
+  },
+  {
+    "id": "wd:Q83085",
+    "eventLabel": "Soviet-Afghan War",
+    "startTime": "1979-12-25T00:00:00Z",
+    "locations": [
+      "Democratic Republic of Afghanistan"
+    ],
+    "participants": [
+      "Democratic Republic of Afghanistan",
+      "Islamic Unity of Afghanistan Mujahideen",
+      "Soviet Union",
+      "Tehran Eight"
+    ]
+  },
+  {
+    "id": "wd:Q87138",
+    "eventLabel": "Greco-Turkish War",
+    "startTime": "1919-05-15T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q94916",
+    "eventLabel": "Second Italo-Ethiopian War",
+    "startTime": "1935-10-03T00:00:00Z",
+    "locations": [
+      "Ethiopian Empire"
+    ],
+    "participants": [
+      "Kingdom of Italy",
+      "Ethiopian Empire"
+    ]
+  },
+  {
+    "id": "wd:Q120843",
+    "eventLabel": "Second Chechen War",
+    "startTime": "1999-08-26T00:00:00Z",
+    "locations": [
+      "Chechnya"
+    ],
+    "participants": [
+      "Vladimir Putin",
+      "Caucasian Front",
+      "Caucasus Emirate",
+      "Russia",
+      "Georgia",
+      "Mujahideen in Chechnya",
+      "Chechen Republic of Ichkeria"
+    ]
+  },
+  {
+    "id": "wd:Q122100",
+    "eventLabel": "Continuation War",
+    "startTime": "1941-06-25T00:00:00Z",
+    "locations": [
+      "Finland"
+    ],
+    "participants": [
+      "Finland",
+      "Soviet Union",
+      "Nazi Germany"
+    ]
+  },
+  {
+    "id": "wd:Q123070",
+    "eventLabel": "Sixth Russo-Turkish War",
+    "startTime": "1768-01-01T00:00:00Z",
+    "locations": [
+      "Eastern Europe"
+    ],
+    "participants": [
+      "Kingdom of Kartli-Kakheti",
+      "Ottoman Greece",
+      "Egypt eyalet",
+      "Russian Empire",
+      "Kingdom of Imereti",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q123210",
+    "eventLabel": "Seventh Russo-Turkish War",
+    "startTime": "1787-08-24T00:00:00Z",
+    "locations": [
+      "Eastern Europe"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Holy Roman Empire",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q127751",
+    "eventLabel": "Wars of the Roses",
+    "startTime": "1455-05-22T00:00:00Z",
+    "locations": [
+      "Kingdom of England"
+    ],
+    "participants": [
+      "House of York",
+      "Richard III of England",
+      "House of Tudor",
+      "House of Lancaster"
+    ]
+  },
+  {
+    "id": "wd:Q129864",
+    "eventLabel": "Indian Mutiny of 1857",
+    "startTime": "1857-05-10T00:00:00Z",
+    "locations": [
+      "Company rule in India"
+    ],
+    "participants": [
+      "Rani Lakshmibai",
+      "Birjis Qadir",
+      "Kunwar Singh",
+      "Oudh State",
+      "Kingdom of Nepal",
+      "Tulsipur State",
+      "British Empire",
+      "Sepoy",
+      "Jhansi",
+      "Gwalior State",
+      "Nana Sahib",
+      "Dhir Shumsher Rana",
+      "East India Company",
+      "Jung Bahadur Rana"
+    ]
+  },
+  {
+    "id": "wd:Q134949",
+    "eventLabel": "Winter War",
+    "startTime": "1939-11-30T00:00:00Z",
+    "locations": [
+      "Finland"
+    ],
+    "participants": [
+      "Finland",
+      "Soviet Union"
+    ]
+  },
+  {
+    "id": "wd:Q138107",
+    "eventLabel": "War of the Sixth Coalition",
+    "startTime": "1813-01-01T00:00:00Z",
+    "locations": [
+      "Central Europe"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q146966",
+    "eventLabel": "First Illyro-Roman War",
+    "startTime": "-0228-01-01T00:00:00Z",
+    "locations": [
+      "Adriatic Sea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q151616",
+    "eventLabel": "Great Northern War",
+    "startTime": "1700-02-22T00:00:00Z",
+    "locations": [
+      "Eastern Europe"
+    ],
+    "participants": [
+      "Wallachia",
+      "Cossack Hetmanate",
+      "Polish–Lithuanian Commonwealth",
+      "Crimean Khanate",
+      "Principality of Moldavia",
+      "Kingdom of Prussia",
+      "Denmark–Norway",
+      "Swedish Empire",
+      "Kalmyk Khanate",
+      "Duke of Holstein-Gottorp",
+      "Kingdom of Great Britain",
+      "Electorate of Saxony",
+      "Ottoman Empire",
+      "Province of Hanover",
+      "Dutch Republic",
+      "Tsardom of Russia"
+    ]
+  },
+  {
+    "id": "wd:Q431001",
+    "eventLabel": "Spanish–Portuguese War of 1762–1763",
+    "startTime": "1762-01-01T00:00:00Z",
+    "locations": [
+      "South America",
+      "Iberian Peninsula"
+    ],
+    "participants": [
+      "Kingdom of France",
+      "Kingdom of Great Britain",
+      "Kingdom of Portugal",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q431177",
+    "eventLabel": "Mongol invasion of Khwarazmian Empire and Eastern Iran",
+    "startTime": "1219-01-01T00:00:00Z",
+    "locations": [
+      "Central Asia"
+    ],
+    "participants": [
+      "Anushtegin dynasty",
+      "Mongol Empire"
+    ]
+  },
+  {
+    "id": "wd:Q431806",
+    "eventLabel": "Arauco War",
+    "startTime": "1546-01-01T00:00:00Z",
+    "locations": [
+      "Chile"
+    ],
+    "participants": [
+      "Spanish Empire",
+      "Mapuche"
+    ]
+  },
+  {
+    "id": "wd:Q438252",
+    "eventLabel": "Old Zürich War",
+    "startTime": "1440-11-11T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Switzerland",
+      "Canton of Zürich",
+      "Appenzell",
+      "Further Austria",
+      "House of Habsburg",
+      "France in the Middle Ages"
+    ]
+  },
+  {
+    "id": "wd:Q442268",
+    "eventLabel": "Anglo-Hanseatic War",
+    "startTime": "1469-01-01T00:00:00Z",
+    "locations": [
+      "English Channel"
+    ],
+    "participants": [
+      "Hanseatic League",
+      "Kingdom of England"
+    ]
+  },
+  {
+    "id": "wd:Q443226",
+    "eventLabel": "Contra insurgency",
+    "startTime": "1981-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q455747",
+    "eventLabel": "Appenzell Wars",
+    "startTime": "1401-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "House of Habsburg",
+      "Appenzell",
+      "prince-abbot",
+      "St. Gallen"
+    ]
+  },
+  {
+    "id": "wd:Q461975",
+    "eventLabel": "First Margrave War",
+    "startTime": "1449-01-01T00:00:00Z",
+    "locations": [
+      "Germany"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q462964",
+    "eventLabel": "November Uprising",
+    "startTime": "1830-11-29T00:00:00Z",
+    "locations": [
+      "Congress Poland"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Congress Poland"
+    ]
+  },
+  {
+    "id": "wd:Q468120",
+    "eventLabel": "Saxon Fratricidal War",
+    "startTime": "1446-01-01T00:00:00Z",
+    "locations": [
+      "Saxony"
+    ],
+    "participants": [
+      "Frederick II",
+      "William III"
+    ]
+  },
+  {
+    "id": "wd:Q468293",
+    "eventLabel": "First Barbary War",
+    "startTime": "1801-05-10T00:00:00Z",
+    "locations": [
+      "Mediterranean Sea"
+    ],
+    "participants": [
+      "Tripoli eyalet",
+      "Sweden",
+      "Kingdom of Sicily",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q477973",
+    "eventLabel": "Gothic War of 535–554",
+    "startTime": "0535-01-01T00:00:00Z",
+    "locations": [
+      "Italian Peninsula",
+      "Sicily",
+      "Dalmatia"
+    ],
+    "participants": [
+      "Visigothic Kingdom",
+      "Heruli",
+      "Francia",
+      "Huns",
+      "Lombards",
+      "Alamanni",
+      "Byzantine Empire",
+      "Sclaveni",
+      "Ostrogothic Kingdom",
+      "Burgundians"
+    ]
+  },
+  {
+    "id": "wd:Q486831",
+    "eventLabel": "Roman–Seleucid War",
+    "startTime": "-0191-01-01T00:00:00Z",
+    "locations": [
+      "Greece",
+      "Asia Minor",
+      "Aegean Sea"
+    ],
+    "participants": [
+      "Aetolian League",
+      "Athamanians",
+      "Ancient Rome",
+      "Rhodes",
+      "Seleucid Empire",
+      "Cappadocia",
+      "Achaean League",
+      "Pergamon",
+      "Macedonia"
+    ]
+  },
+  {
+    "id": "wd:Q49097",
+    "eventLabel": "1948 Palestine war",
+    "startTime": "1947-11-30T00:00:00Z",
+    "locations": [
+      "Levant"
+    ],
+    "participants": [
+      "Israel",
+      "Jordan",
+      "Irgun",
+      "Yishuv",
+      "Army of the Holy War",
+      "Palmach",
+      "Lebanon",
+      "Kingdom of Egypt",
+      "Kingdom of Iraq",
+      "Arab Liberation Army",
+      "First Syrian Republic",
+      "Haganah",
+      "Lehi"
+    ]
+  },
+  {
+    "id": "wd:Q49100",
+    "eventLabel": "Yom Kippur War",
+    "startTime": "1973-10-06T00:00:00Z",
+    "locations": [
+      "Near East"
+    ],
+    "participants": [
+      "Egypt",
+      "Israel",
+      "Syria"
+    ]
+  },
+  {
+    "id": "wd:Q49101",
+    "eventLabel": "Suez Crisis",
+    "startTime": "1956-10-29T00:00:00Z",
+    "locations": [
+      "Sinai Peninsula"
+    ],
+    "participants": [
+      "Egypt",
+      "United Kingdom",
+      "France",
+      "Israel"
+    ]
+  },
+  {
+    "id": "wd:Q49103",
+    "eventLabel": "1982 Lebanon War",
+    "startTime": "1982-06-06T00:00:00Z",
+    "locations": [
+      "Lebanon",
+      "Syria"
+    ],
+    "participants": [
+      "Israel",
+      "Syria",
+      "Armenian Secret Army for the Liberation of Armenia",
+      "Islamic Unification Movement",
+      "Lebanese National Resistance Front",
+      "Al-Mourabitoun",
+      "Islamic Amal",
+      "South Lebanon Army",
+      "Kurdistan Workers' Party",
+      "Lebanese Front",
+      "Palestine Liberation Organization",
+      "Hezbollah",
+      "Amal Movement"
+    ]
+  },
+  {
+    "id": "wd:Q49104",
+    "eventLabel": "2006 Lebanon War",
+    "startTime": "2006-07-12T00:00:00Z",
+    "locations": [
+      "Northern District",
+      "Dahyeh",
+      "Southern Lebanon"
+    ],
+    "participants": [
+      "Popular Front for the Liberation of Palestine – General Command",
+      "Hezbollah",
+      "Israel Defense Forces",
+      "Lebanese Communist Party",
+      "Amal Movement"
+    ]
+  },
+  {
+    "id": "wd:Q51650",
+    "eventLabel": "People's Crusade",
+    "startTime": "1096-04-01T00:00:00Z",
+    "locations": [
+      "Anatolia",
+      "Central Europe"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q54434",
+    "eventLabel": "War of Jenkins' Ear",
+    "startTime": "1739-10-22T00:00:00Z",
+    "locations": [
+      "Province of Georgia",
+      "Pacific Ocean",
+      "Province of Tierra Firme",
+      "Caribbean",
+      "Spanish Florida",
+      "Atlantic Ocean"
+    ],
+    "participants": [
+      "Kingdom of Great Britain",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q58947",
+    "eventLabel": "Paraguayan War",
+    "startTime": "1864-12-27T00:00:00Z",
+    "locations": [
+      "Southern Cone"
+    ],
+    "participants": [
+      "Empire of Brazil",
+      "Argentina",
+      "Uruguay",
+      "Paraguay",
+      "Triple Alliance"
+    ]
+  },
+  {
+    "id": "wd:Q60489",
+    "eventLabel": "Albanian–Venetian War",
+    "startTime": "1447-12-01T00:00:00Z",
+    "locations": [
+      "Albania"
+    ],
+    "participants": [
+      "Republic of Venice",
+      "League of Lezhë",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q68969",
+    "eventLabel": "Croatian War of Independence",
+    "startTime": "1991-03-31T00:00:00Z",
+    "locations": [
+      "Croatia"
+    ],
+    "participants": [
+      "Republic of Serbia",
+      "Republic of Serbian Krajina",
+      "Socialist Federal Republic of Yugoslavia",
+      "Yugoslav People's Army",
+      "Republic of Bosnia and Herzegovina",
+      "Republika Srpska",
+      "Croatia"
+    ]
+  },
+  {
+    "id": "wd:Q369291",
+    "eventLabel": "Anglo-Spanish War",
+    "startTime": "1654-01-01T00:00:00Z",
+    "locations": [
+      "Caribbean",
+      "Spanish Netherlands",
+      "Canary Islands",
+      "Cádiz"
+    ],
+    "participants": [
+      "House of Stuart",
+      "Commonwealth of England",
+      "Kingdom of France",
+      "Habsburg Spain"
+    ]
+  },
+  {
+    "id": "wd:Q370963",
+    "eventLabel": "Russo-Swedish War of 1554–1557",
+    "startTime": "1554-01-01T00:00:00Z",
+    "locations": [
+      "Karelia"
+    ],
+    "participants": [
+      "history of Sweden (1523–1611)",
+      "Tsardom of Russia"
+    ]
+  },
+  {
+    "id": "wd:Q371394",
+    "eventLabel": "Bangladesh Liberation War",
+    "startTime": "1971-03-26T00:00:00Z",
+    "locations": [
+      "East Pakistan"
+    ],
+    "participants": [
+      "Soviet Union",
+      "India",
+      "United States",
+      "Pakistan",
+      "Provisional Government of the People's Republic of Bangladesh"
+    ]
+  },
+  {
+    "id": "wd:Q372330",
+    "eventLabel": "Fifth Syrian War",
+    "startTime": "-0201-01-01T00:00:00Z",
+    "locations": [
+      "Coele-Syria"
+    ],
+    "participants": [
+      "Seleucid Empire",
+      "Ptolemaic Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q372338",
+    "eventLabel": "Sixth Syrian War",
+    "startTime": "-0169-01-01T00:00:00Z",
+    "locations": [
+      "Coele-Syria"
+    ],
+    "participants": [
+      "Seleucid Empire",
+      "Ptolemaic Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q381375",
+    "eventLabel": "First Nagorno-Karabakh War",
+    "startTime": "1988-02-20T00:00:00Z",
+    "locations": [
+      "Azerbaijan",
+      "Armenia",
+      "Nagorno-Karabakh",
+      "Karabakh"
+    ],
+    "participants": [
+      "Armenia",
+      "Soviet Union",
+      "Nagorno-Karabakh Autonomous Oblast",
+      "Azerbaijan Soviet Socialist Republic",
+      "Armenian Soviet Socialist Republic",
+      "Armenian Revolutionary Federation",
+      "Azerbaijan",
+      "Republic of Artsakh",
+      "Azerbaijani Popular Front Party"
+    ]
+  },
+  {
+    "id": "wd:Q382116",
+    "eventLabel": "Caucasian War",
+    "startTime": "1763-01-01T00:00:00Z",
+    "locations": [
+      "Caucasus"
+    ],
+    "participants": [
+      "Circassia",
+      "Principality of Mingrelia",
+      "Caucasian Imamate",
+      "Principality of Guria",
+      "Russian Empire",
+      "Principality of Svaneti"
+    ]
+  },
+  {
+    "id": "wd:Q385676",
+    "eventLabel": "Ōnin War",
+    "startTime": "1467-01-01T00:00:00Z",
+    "locations": [
+      "Yamashiro Province"
+    ],
+    "participants": [
+      "Hatakeyama clan",
+      "Ikkō-ikki",
+      "Yamana clan",
+      "Ōuchi clan",
+      "Hosokawa clan",
+      "Ikkō-shū",
+      "Shiba clan"
+    ]
+  },
+  {
+    "id": "wd:Q387020",
+    "eventLabel": "Social War of 357-355 BCE",
+    "startTime": "-0356-01-01T00:00:00Z",
+    "locations": [
+      "Aegean Sea"
+    ],
+    "participants": [
+      "Byzantium",
+      "Chios",
+      "Rhodes",
+      "Kos",
+      "Second Athenian League",
+      "Athens"
+    ]
+  },
+  {
+    "id": "wd:Q404517",
+    "eventLabel": "Kargil War",
+    "startTime": "1999-05-03T00:00:00Z",
+    "locations": [
+      "Kargil district"
+    ],
+    "participants": [
+      "Pakistan",
+      "India"
+    ]
+  },
+  {
+    "id": "wd:Q417744",
+    "eventLabel": "Dano-Swedish War",
+    "startTime": "1658-08-05T00:00:00Z",
+    "locations": [
+      "Denmark"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q418151",
+    "eventLabel": "Second Opium War",
+    "startTime": "1856-01-01T00:00:00Z",
+    "locations": [
+      "Qing dynasty"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Second French Empire",
+      "Qing dynasty",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q422082",
+    "eventLabel": "Philippine Revolution",
+    "startTime": "1896-01-01T00:00:00Z",
+    "locations": [
+      "Philippines"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q426201",
+    "eventLabel": "Gunboat War",
+    "startTime": "1807-01-01T00:00:00Z",
+    "locations": [
+      "North Sea"
+    ],
+    "participants": [
+      "Denmark–Norway",
+      "United Kingdom of Great Britain and Ireland"
+    ]
+  },
+  {
+    "id": "wd:Q430053",
+    "eventLabel": "Great Sioux War of 1876",
+    "startTime": "1876-01-01T00:00:00Z",
+    "locations": [
+      "Montana Territory"
+    ],
+    "participants": [
+      "United States",
+      "Cheyennes",
+      "Pawnee Nation",
+      "Lakota people",
+      "Shoshone",
+      "Arapaho people",
+      "Crow Nation",
+      "Dakota people"
+    ]
+  },
+  {
+    "id": "wd:Q430572",
+    "eventLabel": "Scottish–Norwegian War",
+    "startTime": "1262-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Kingdom of Norway",
+      "Kingdom of Scotland"
+    ]
+  },
+  {
+    "id": "wd:Q430726",
+    "eventLabel": "Anglo-Spanish War",
+    "startTime": "1585-01-01T00:00:00Z",
+    "locations": [
+      "Atlantic Ocean"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q151663",
+    "eventLabel": "Revolt of the Comuneros",
+    "startTime": "1520-01-01T00:00:00Z",
+    "locations": [
+      "Crown of Castile"
+    ],
+    "participants": [
+      "Charles V",
+      "list of people associated with the Revolt of the Comuneros",
+      "Comunero"
+    ]
+  },
+  {
+    "id": "wd:Q152004",
+    "eventLabel": "War of the Pacific",
+    "startTime": "1879-04-05T00:00:00Z",
+    "locations": [
+      "Peru",
+      "Bolivia"
+    ],
+    "participants": [
+      "Peru",
+      "Bolivia",
+      "Chile"
+    ]
+  },
+  {
+    "id": "wd:Q152218",
+    "eventLabel": "Nine Years' War",
+    "startTime": "1688-09-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Ireland",
+      "Asia",
+      "North America",
+      "South America",
+      "Europe"
+    ],
+    "participants": [
+      "Grand Alliance",
+      "Kingdom of Scotland",
+      "Kingdom of France"
+    ]
+  },
+  {
+    "id": "wd:Q153650",
+    "eventLabel": "Austro-Prussian War",
+    "startTime": "1866-06-14T00:00:00Z",
+    "locations": [
+      "Northern Germany",
+      "Bohemia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q154697",
+    "eventLabel": "French and Indian War",
+    "startTime": "1754-01-01T00:00:00Z",
+    "locations": [
+      "North America"
+    ],
+    "participants": [
+      "Jeffery Amherst, 1st Baron Amherst",
+      "Iroquois",
+      "Kingdom of Great Britain",
+      "Mi’kmaw",
+      "Jean Erdman, Baron Dieskau",
+      "Cherokee",
+      "John Campbell, 4th Earl of Loudoun",
+      "Pierre de Rigaud, Marquis de Vaudreuil-Cavagnal",
+      "John Forbes",
+      "François-Marie Le Marchand de Lignery",
+      "Louis-Joseph de Montcalm",
+      "Lenape",
+      "Kingdom of France",
+      "Catawba people",
+      "Odawa",
+      "Edward Braddock",
+      "New France",
+      "George Washington",
+      "Algonquin people",
+      "Wyandot people",
+      "Ojibwe",
+      "Shawnee",
+      "Abenaki people",
+      "British America",
+      "James Abercrombie",
+      "Wabanaki Confederacy",
+      "James Wolfe"
+    ]
+  },
+  {
+    "id": "wd:Q154940",
+    "eventLabel": "Lapland War",
+    "startTime": "1944-09-15T00:00:00Z",
+    "locations": [
+      "Lapland"
+    ],
+    "participants": [
+      "Ruben Lagus",
+      "Soviet Union",
+      "Nazi Germany",
+      "Finland",
+      "Lothar Rendulic",
+      "August Krakau",
+      "Hjalmar Siilasvuo",
+      "Aaro Pajari"
+    ]
+  },
+  {
+    "id": "wd:Q154981",
+    "eventLabel": "Second Schleswig War",
+    "startTime": "1864-02-01T00:00:00Z",
+    "locations": [
+      "Duchy of Schleswig"
+    ],
+    "participants": [
+      "German Confederation",
+      "Prussia",
+      "Denmark",
+      "Austrian Empire"
+    ]
+  },
+  {
+    "id": "wd:Q157548",
+    "eventLabel": "War of the Bavarian Succession",
+    "startTime": "1778-07-03T00:00:00Z",
+    "locations": [
+      "Bohemia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q158677",
+    "eventLabel": "Northern Seven Years' War",
+    "startTime": "1563-01-01T00:00:00Z",
+    "locations": [
+      "Scandinavia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q159950",
+    "eventLabel": "Russo-Japanese War",
+    "startTime": "1904-02-08T00:00:00Z",
+    "locations": [
+      "Manchuria"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Empire of Japan"
+    ]
+  },
+  {
+    "id": "wd:Q163270",
+    "eventLabel": "Second Thirty Years' War",
+    "startTime": "1914-01-01T00:00:00Z",
+    "locations": [
+      "Eurasia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q46083",
+    "eventLabel": "Franco-Prussian War",
+    "startTime": "1870-07-19T00:00:00Z",
+    "locations": [
+      "France"
+    ],
+    "participants": [
+      "Kingdom of Württemberg",
+      "German Empire",
+      "Kingdom of Bavaria",
+      "North German Confederation",
+      "Grand Duchy of Baden",
+      "French Third Republic",
+      "Second French Empire"
+    ]
+  },
+  {
+    "id": "wd:Q47985",
+    "eventLabel": "Rus'–Byzantine War of 1043",
+    "startTime": "1043-01-01T00:00:00Z",
+    "locations": [
+      "Constantinople"
+    ],
+    "participants": [
+      "Kievan Rus'",
+      "Byzantine Empire"
+    ]
+  },
+  {
+    "id": "wd:Q48249",
+    "eventLabel": "Falklands War",
+    "startTime": "1982-04-02T00:00:00Z",
+    "locations": [
+      "South Georgia and the South Sandwich Islands",
+      "Falkland Islands"
+    ],
+    "participants": [
+      "Argentina",
+      "United Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q48883",
+    "eventLabel": "Goguryeo–Sui War",
+    "startTime": "0598-01-01T00:00:00Z",
+    "locations": [
+      "Manchuria"
+    ],
+    "participants": [
+      "Goguryeo",
+      "Sui dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q49077",
+    "eventLabel": "Six-Day War",
+    "startTime": "1967-06-05T00:00:00Z",
+    "locations": [
+      "Middle East"
+    ],
+    "participants": [
+      "Israel",
+      "Jordan",
+      "Syria",
+      "Lebanon",
+      "Egypt",
+      "Iraq"
+    ]
+  },
+  {
+    "id": "wd:Q49092",
+    "eventLabel": "1948 Arab–Israeli War",
+    "startTime": "1948-05-15T00:00:00Z",
+    "locations": [
+      "Palestine",
+      "Sinai Peninsula",
+      "Southern Lebanon"
+    ],
+    "participants": [
+      "Army of the Holy War",
+      "Israel",
+      "Arab Liberation Army",
+      "League of Arab States"
+    ]
+  },
+  {
+    "id": "wd:Q163476",
+    "eventLabel": "Ottoman–Safavid War",
+    "startTime": "1623-01-01T00:00:00Z",
+    "locations": [
+      "Mesopotamia"
+    ],
+    "participants": [
+      "Safavid Iran",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q165136",
+    "eventLabel": "Swabian War",
+    "startTime": "1499-02-01T00:00:00Z",
+    "locations": [
+      "Switzerland"
+    ],
+    "participants": [
+      "Swabian League",
+      "Three Leagues"
+    ]
+  },
+  {
+    "id": "wd:Q166001",
+    "eventLabel": "Scanian War",
+    "startTime": "1675-01-01T00:00:00Z",
+    "locations": [
+      "Scandinavia"
+    ],
+    "participants": [
+      "Denmark–Norway",
+      "Swedish Empire",
+      "Holy Roman Empire",
+      "Kingdom of France",
+      "Dutch Republic",
+      "Brandenburg-Prussia"
+    ]
+  },
+  {
+    "id": "wd:Q168442",
+    "eventLabel": "Anglo-Spanish War of 1625–1630",
+    "startTime": "1625-11-01T00:00:00Z",
+    "locations": [
+      "Iberian Peninsula",
+      "English Channel",
+      "Low Countries",
+      "Spanish Main",
+      "Atlantic Ocean"
+    ],
+    "participants": [
+      "Kingdom of Scotland",
+      "Hispanic Monarchy",
+      "Kingdom of England",
+      "Dutch Republic"
+    ]
+  },
+  {
+    "id": "wd:Q168556",
+    "eventLabel": "Schmalkaldic War",
+    "startTime": "1546-07-20T00:00:00Z",
+    "locations": [
+      "Holy Roman Empire"
+    ],
+    "participants": [
+      "Schmalkaldic League",
+      "Holy Roman Empire",
+      "Charles V"
+    ]
+  },
+  {
+    "id": "wd:Q170314",
+    "eventLabel": "Second Sino-Japanese War",
+    "startTime": "1937-07-07T00:00:00Z",
+    "locations": [
+      "China"
+    ],
+    "participants": [
+      "Republic of China",
+      "Taiwan",
+      "Empire of Japan"
+    ]
+  },
+  {
+    "id": "wd:Q170682",
+    "eventLabel": "Gaza War (2008–2009)",
+    "startTime": "2008-12-27T00:00:00Z",
+    "locations": [
+      "Negev",
+      "Gaza Strip"
+    ],
+    "participants": [
+      "Israel",
+      "Hamas",
+      "Popular Front for the Liberation of Palestine",
+      "Fatah",
+      "Gaza Strip",
+      "Palestinian Islamic Jihad"
+    ]
+  },
+  {
+    "id": "wd:Q172068",
+    "eventLabel": "World War II in Yugoslav Macedonia",
+    "startTime": "1941-10-11T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Kingdom of Italy",
+      "Nazi Germany",
+      "Chetniks",
+      "Albanian Kingdom",
+      "Kingdom of Bulgaria",
+      "Italian protectorate of Albania",
+      "Yugoslav Partisans"
+    ]
+  },
+  {
+    "id": "wd:Q174904",
+    "eventLabel": "Spartan–Persian War",
+    "startTime": "-0398-01-01T00:00:00Z",
+    "locations": [
+      "Asia Minor"
+    ],
+    "participants": [
+      "Achaemenid Empire",
+      "Sparta"
+    ]
+  },
+  {
+    "id": "wd:Q177109",
+    "eventLabel": "Slovak–Hungarian War",
+    "startTime": "1939-03-23T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Kingdom of Hungary",
+      "Slovak Republic"
+    ]
+  },
+  {
+    "id": "wd:Q177918",
+    "eventLabel": "First Balkan War",
+    "startTime": "1912-10-08T00:00:00Z",
+    "locations": [
+      "Balkans"
+    ],
+    "participants": [
+      "Kingdom of Greece",
+      "Kingdom of Serbia",
+      "Kingdom of Montenegro",
+      "Kingdom of Bulgaria",
+      "Ottoman Empire",
+      "Balkan League"
+    ]
+  },
+  {
+    "id": "wd:Q178687",
+    "eventLabel": "First Sino-Japanese War",
+    "startTime": "1894-08-01T00:00:00Z",
+    "locations": [
+      "Korea"
+    ],
+    "participants": [
+      "Empire of Japan",
+      "Qing dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q179077",
+    "eventLabel": "Pontiac's War",
+    "startTime": "1763-01-01T00:00:00Z",
+    "locations": [
+      "Great Lakes region"
+    ],
+    "participants": [
+      "Potawatomi",
+      "Piankeshaw",
+      "Mascouten",
+      "Wyandot people",
+      "Ojibwe",
+      "Shawnee",
+      "Miami people",
+      "Iroquois",
+      "Mingo",
+      "Kickapoo",
+      "Wea",
+      "Kingdom of Great Britain",
+      "Lenape",
+      "Odawa"
+    ]
+  },
+  {
+    "id": "wd:Q179250",
+    "eventLabel": "French invasion of Russia",
+    "startTime": "1812-06-24T00:00:00Z",
+    "locations": [
+      "Russian Empire"
+    ],
+    "participants": [
+      "Russian Empire",
+      "First French Empire"
+    ]
+  },
+  {
+    "id": "wd:Q179275",
+    "eventLabel": "insurgency in Khyber Pakhtunkhwa",
+    "startTime": "2004-03-16T00:00:00Z",
+    "locations": [
+      "Federally Administered Tribal Areas"
+    ],
+    "participants": [
+      "Pakistan",
+      "Pakistani Taliban",
+      "Islamic State – Khorasan Province",
+      "Turkistan Islamic Party",
+      "Tehreek-e-Nafaz-e-Shariat-e-Mohammadi",
+      "Islamic Movement of Uzbekistan",
+      "Jundallah",
+      "Islamic State",
+      "United States Air Force",
+      "Inter-Services Intelligence",
+      "United States",
+      "Lashkar-e-Jhangvi",
+      "Al-Qaeda",
+      "United Kingdom",
+      "Abu Bakr al-Baghdadi",
+      "Pakistan Armed Forces",
+      "Lashkar-e-Islam",
+      "Jamaat-ul-Ahrar",
+      "Federal Constabulary"
+    ]
+  },
+  {
+    "id": "wd:Q182865",
+    "eventLabel": "War in Afghanistan (2001–2021)",
+    "startTime": "2001-10-07T00:00:00Z",
+    "locations": [
+      "Afghanistan"
+    ],
+    "participants": [
+      "United Kingdom",
+      "Turkistan Islamic Party",
+      "Tehreek-e-Nafaz-e-Shariat-e-Mohammadi",
+      "United States",
+      "Australia",
+      "Islamic Emirate of Afghanistan",
+      "Canada",
+      "Islamic Movement of Uzbekistan",
+      "055 Brigade",
+      "Germany",
+      "Northern Alliance",
+      "Al-Qaeda"
+    ]
+  },
+  {
+    "id": "wd:Q184183",
+    "eventLabel": "Second Balkan War",
+    "startTime": "1913-06-29T00:00:00Z",
+    "locations": [
+      "Balkans"
+    ],
+    "participants": [
+      "Kingdom of Greece",
+      "Kingdom of Serbia",
+      "Kingdom of Romania",
+      "Kingdom of Montenegro",
+      "Kingdom of Bulgaria",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q184637",
+    "eventLabel": "Ten Years' War",
+    "startTime": "1868-10-10T00:00:00Z",
+    "locations": [
+      "Cuba"
+    ],
+    "participants": [
+      "Ejército Libertador Cubano",
+      "Spain under the Restoration"
+    ]
+  },
+  {
+    "id": "wd:Q185729",
+    "eventLabel": "war on terror",
+    "startTime": "2001-09-11T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "United Kingdom",
+      "Taliban",
+      "Turkistan Islamic Party",
+      "United States",
+      "Russia",
+      "France",
+      "Islamic State",
+      "Al-Qaeda",
+      "People's Republic of China"
+    ]
+  },
+  {
+    "id": "wd:Q186284",
+    "eventLabel": "Polish–Soviet War",
+    "startTime": "1919-02-01T00:00:00Z",
+    "locations": [
+      "Central and Eastern Europe"
+    ],
+    "participants": [
+      "Byelorussian Soviet Socialist Republic",
+      "Polish Socialistic Soviet Republic",
+      "Russian Soviet Federative Socialist Republic",
+      "Lithuanian–Byelorussian Soviet Socialist Republic",
+      "Ukrainian Soviet Socialist Republic",
+      "Second Polish Republic"
+    ]
+  },
+  {
+    "id": "wd:Q186336",
+    "eventLabel": "Dutch Revolt",
+    "startTime": "1568-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Spanish Empire",
+      "Dutch Republic"
+    ]
+  },
+  {
+    "id": "wd:Q189266",
+    "eventLabel": "Eastern Front",
+    "startTime": "1941-06-22T00:00:00Z",
+    "locations": [
+      "Soviet Union",
+      "Central Europe",
+      "Balkans",
+      "Europe",
+      "Northern Europe",
+      "Eastern Europe"
+    ],
+    "participants": [
+      "Fascist Italy",
+      "Kingdom of Romania",
+      "Soviet Union",
+      "Nazi Germany",
+      "Finland",
+      "Allies of World War II",
+      "Spanish Republican government in exile",
+      "Hungary",
+      "Slovak Republic",
+      "Francoist Spain",
+      "Yugoslav Partisans"
+    ]
+  },
+  {
+    "id": "wd:Q1112854",
+    "eventLabel": "Ming–Hồ War",
+    "startTime": "1406-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Ming dynasty",
+      "Hồ dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q1113196",
+    "eventLabel": "War of Comacchio",
+    "startTime": "1708-05-24T00:00:00Z",
+    "locations": [
+      "Central Italy"
+    ],
+    "participants": [
+      "Holy Roman Empire",
+      "Papal States"
+    ]
+  },
+  {
+    "id": "wd:Q1116646",
+    "eventLabel": "Anglo-Swedish War",
+    "startTime": "1810-11-17T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q1122337",
+    "eventLabel": "Second Persian invasion of Greece",
+    "startTime": "-0479-01-01T00:00:00Z",
+    "locations": [
+      "Greece"
+    ],
+    "participants": [
+      "Achaemenid Empire",
+      "Sparta",
+      "Athens"
+    ]
+  },
+  {
+    "id": "wd:Q1123592",
+    "eventLabel": "Cisalpine Gaul War",
+    "startTime": "-0224-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1132940",
+    "eventLabel": "Polish–Cossack–Tatar War",
+    "startTime": "1666-01-01T00:00:00Z",
+    "locations": [
+      "Ukraine"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1132994",
+    "eventLabel": "Polish–Ottoman War of 1683–99",
+    "startTime": "1683-01-01T00:00:00Z",
+    "locations": [
+      "Austria"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1136575",
+    "eventLabel": "Vandalic War",
+    "startTime": "0533-06-01T00:00:00Z",
+    "locations": [
+      "Sardinia",
+      "North Africa"
+    ],
+    "participants": [
+      "Vandal Kingdom",
+      "Byzantine Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1139484",
+    "eventLabel": "Creek War of 1836",
+    "startTime": "1836-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1139887",
+    "eventLabel": "Russo-Persian War",
+    "startTime": "1804-01-01T00:00:00Z",
+    "locations": [
+      "North Caucasus"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Qajar dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q1140134",
+    "eventLabel": "Invasion of Ryukyu",
+    "startTime": "1609-03-07T00:00:00Z",
+    "locations": [
+      "Ryukyu Islands"
+    ],
+    "participants": [
+      "Ryukyu Kingdom",
+      "Satsuma Domain"
+    ]
+  },
+  {
+    "id": "wd:Q1140492",
+    "eventLabel": "Smolensk War",
+    "startTime": "1632-01-01T00:00:00Z",
+    "locations": [
+      "Polish–Lithuanian Commonwealth",
+      "Smolensk Voivodeship"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Władysław IV Vasa",
+      "Krzysztof Radziwiłł",
+      "Mikhail Shein",
+      "Marcin Kazanowski",
+      "Tsardom of Russia",
+      "Aleksander Korwin Gosiewski"
+    ]
+  },
+  {
+    "id": "wd:Q1143379",
+    "eventLabel": "1991–1992 South Ossetia War",
+    "startTime": "1991-01-05T00:00:00Z",
+    "locations": [
+      "South Ossetia"
+    ],
+    "participants": [
+      "National Guard of Georgia",
+      "Internal Troops of Georgia",
+      "North Ossetia–Alania"
+    ]
+  },
+  {
+    "id": "wd:Q1146897",
+    "eventLabel": "War of Urbino",
+    "startTime": "1517-01-01T00:00:00Z",
+    "locations": [
+      "Duchy of Urbino"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1151705",
+    "eventLabel": "Chu–Han Contention",
+    "startTime": "-0205-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1151913",
+    "eventLabel": "First Anglo-Dutch War",
+    "startTime": "1652-01-01T00:00:00Z",
+    "locations": [
+      "English Channel"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1153331",
+    "eventLabel": "Second Ottoman–Venetian War",
+    "startTime": "1499-01-01T00:00:00Z",
+    "locations": [
+      "Adriatic Sea",
+      "Aegean Sea",
+      "Ionian Sea"
+    ],
+    "participants": [
+      "Republic of Venice",
+      "Catholic Monarchy",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1154983",
+    "eventLabel": "First Ottoman–Venetian War",
+    "startTime": "1463-01-01T00:00:00Z",
+    "locations": [
+      "Peloponnese",
+      "Euboea",
+      "Friuli"
+    ],
+    "participants": [
+      "Principality of Zeta",
+      "Skanderbeg",
+      "Ottoman Empire",
+      "Papal States",
+      "Republic of Venice",
+      "Maniots"
+    ]
+  },
+  {
+    "id": "wd:Q1163209",
+    "eventLabel": "Hungarian–Ottoman War",
+    "startTime": "1366-01-01T00:00:00Z",
+    "locations": [
+      "Balkans",
+      "Kingdom of Hungary"
+    ],
+    "participants": [
+      "Kingdom of Hungary",
+      "Second Bulgarian Empire",
+      "Ottoman Empire",
+      "Papal States",
+      "Republic of Venice",
+      "County of Savoy"
+    ]
+  },
+  {
+    "id": "wd:Q1163213",
+    "eventLabel": "Hungarian–Turkish War",
+    "startTime": "1521-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1164169",
+    "eventLabel": "Burmese–Siamese War of 1547–1549",
+    "startTime": "1547-10-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Taungoo dynasty",
+      "Ayutthaya Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1178498",
+    "eventLabel": "Polish-Ottoman War of 1593-1595",
+    "startTime": "1593-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1186260",
+    "eventLabel": "Creek War",
+    "startTime": "1813-01-01T00:00:00Z",
+    "locations": [
+      "Southern United States"
+    ],
+    "participants": [
+      "Andrew Jackson",
+      "United States",
+      "Muscogee",
+      "Cherokee",
+      "William Weatherford",
+      "Choctaw",
+      "Red Sticks",
+      "Peter McQueen",
+      "William McIntosh",
+      "Menawa",
+      "John Coffee"
+    ]
+  },
+  {
+    "id": "wd:Q1187411",
+    "eventLabel": "Gosannen War",
+    "startTime": "1083-01-01T00:00:00Z",
+    "locations": [
+      "Mutsu Province"
+    ],
+    "participants": [
+      "Kiyohara no Iehira",
+      "Q11560514",
+      "Fujiwara no Kiyohira",
+      "Minamoto no Yoshiie"
+    ]
+  },
+  {
+    "id": "wd:Q495858",
+    "eventLabel": "Chickasaw Wars",
+    "startTime": "1721-01-01T00:00:00Z",
+    "locations": [
+      "Mississippi River"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q499229",
+    "eventLabel": "Boeotian War",
+    "startTime": "-0378-12-01T00:00:00Z",
+    "locations": [
+      "Boeotia"
+    ],
+    "participants": [
+      "Boeotia",
+      "Peloponnesian League"
+    ]
+  },
+  {
+    "id": "wd:Q499909",
+    "eventLabel": "Saxon Wars",
+    "startTime": "0772-01-01T00:00:00Z",
+    "locations": [
+      "Germania"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q510588",
+    "eventLabel": "War of the Lombards",
+    "startTime": "1228-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Jerusalem",
+      "Kingdom of Cyprus"
+    ],
+    "participants": [
+      "Knights Templar",
+      "Kingdom of Cyprus",
+      "Teutonic Order",
+      "Pope",
+      "Republic of Genoa",
+      "County of Tripoli",
+      "Holy Roman Empire",
+      "Knights Hospitaller",
+      "Republic of Pisa",
+      "Kingdom of Jerusalem",
+      "Principality of Antioch"
+    ]
+  },
+  {
+    "id": "wd:Q517578",
+    "eventLabel": "King George's War",
+    "startTime": "1744-01-01T00:00:00Z",
+    "locations": [
+      "North America"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q524189",
+    "eventLabel": "Cologne War",
+    "startTime": "1583-01-01T00:00:00Z",
+    "locations": [
+      "Electorate of Cologne"
+    ],
+    "participants": [
+      "Gebhard Truchsess of Waldburg",
+      "Philip II of Spain",
+      "Adolphus of Neuenahr",
+      "Solms-Braunfels",
+      "House of Wittelsbach",
+      "House of Farnese",
+      "Isenburg-Grenzau",
+      "Claude de Berlaymont",
+      "Ernest of Bavaria",
+      "House of Mansfeld",
+      "Palatinate-Zweibrücken",
+      "House of Waldburg",
+      "history of Cologne",
+      "House of Nassau"
+    ]
+  },
+  {
+    "id": "wd:Q525097",
+    "eventLabel": "Persian Expedition of 1796",
+    "startTime": "1796-04-01T00:00:00Z",
+    "locations": [
+      "North Caucasus"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Qajar dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q528758",
+    "eventLabel": "Mixtón War",
+    "startTime": "1540-01-01T00:00:00Z",
+    "locations": [
+      "Nueva Galicia"
+    ],
+    "participants": [
+      "Hispanic Monarchy",
+      "Caxcan"
+    ]
+  },
+  {
+    "id": "wd:Q545449",
+    "eventLabel": "Iraq War",
+    "startTime": "2003-03-20T00:00:00Z",
+    "locations": [
+      "Iraq"
+    ],
+    "participants": [
+      "South Korea",
+      "Portugal",
+      "Tonga",
+      "Nicaragua",
+      "Netherlands",
+      "Thailand",
+      "Czech Republic",
+      "Norway",
+      "Azerbaijan",
+      "Honduras",
+      "Dominican Republic",
+      "Latvia",
+      "Bulgaria",
+      "Spain",
+      "Italy",
+      "Iraq",
+      "Ukraine",
+      "Philippines",
+      "Mongolia",
+      "Japan",
+      "Romania",
+      "Lithuania",
+      "Bosnia and Herzegovina",
+      "Slovakia",
+      "Armenia",
+      "United States",
+      "Poland",
+      "Albania",
+      "Moldova",
+      "Hungary",
+      "El Salvador",
+      "Denmark",
+      "United Kingdom",
+      "North Macedonia",
+      "Australia",
+      "Estonia",
+      "Georgia",
+      "Kazakhstan",
+      "Ecuador",
+      "New Zealand"
+    ]
+  },
+  {
+    "id": "wd:Q548395",
+    "eventLabel": "Iguape War",
+    "startTime": "1534-01-01T00:00:00Z",
+    "locations": [
+      "São Vicente Captaincy"
+    ],
+    "participants": [
+      "Hispanic Monarchy",
+      "Kingdom of Portugal"
+    ]
+  },
+  {
+    "id": "wd:Q550172",
+    "eventLabel": "War of the Breton Succession",
+    "startTime": "1341-01-01T00:00:00Z",
+    "locations": [
+      "Brittany"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q552373",
+    "eventLabel": "Fourth Macedonian War",
+    "startTime": "-0149-01-01T00:00:00Z",
+    "locations": [
+      "Macedonia"
+    ],
+    "participants": [
+      "Macedonia",
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q558423",
+    "eventLabel": "Polish–Teutonic War of 1519–21",
+    "startTime": "1520-01-10T00:00:00Z",
+    "locations": [
+      "State of the Teutonic Order"
+    ],
+    "participants": [
+      "History of Poland during the Jagiellonian dynasty",
+      "Teutonic Order"
+    ]
+  },
+  {
+    "id": "wd:Q559181",
+    "eventLabel": "First Silesian War",
+    "startTime": "1740-12-16T00:00:00Z",
+    "locations": [
+      "Silesia"
+    ],
+    "participants": [
+      "Kingdom of Prussia",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q568387",
+    "eventLabel": "Peasants' War",
+    "startTime": "1798-10-12T00:00:00Z",
+    "locations": [
+      "Southern Netherlands"
+    ],
+    "participants": [
+      "Southern Netherlands",
+      "French First Republic"
+    ]
+  },
+  {
+    "id": "wd:Q573472",
+    "eventLabel": "Soviet-Bulgarian War",
+    "startTime": "1944-09-05T00:00:00Z",
+    "locations": [
+      "Bulgaria"
+    ],
+    "participants": [
+      "Bulgaria",
+      "Soviet Union"
+    ]
+  },
+  {
+    "id": "wd:Q576292",
+    "eventLabel": "Fourth Anglo-Dutch War",
+    "startTime": "1780-01-01T00:00:00Z",
+    "locations": [
+      "North Sea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q576338",
+    "eventLabel": "Japanese invasions of Korea",
+    "startTime": "1592-05-23T00:00:00Z",
+    "locations": [
+      "Korean Peninsula"
+    ],
+    "participants": [
+      "Go-Yōzei",
+      "Seonjo of Joseon",
+      "Toyotomi Hideyoshi",
+      "Wanli Emperor",
+      "Toyotomi government"
+    ]
+  },
+  {
+    "id": "wd:Q580961",
+    "eventLabel": "Agacher Strip War",
+    "startTime": "1985-12-14T00:00:00Z",
+    "locations": [
+      "Burkina Faso–Mali border"
+    ],
+    "participants": [
+      "Mali",
+      "Burkina Faso"
+    ]
+  },
+  {
+    "id": "wd:Q582584",
+    "eventLabel": "First Anglo-Sikh War",
+    "startTime": "1845-12-11T00:00:00Z",
+    "locations": [
+      "Punjab"
+    ],
+    "participants": [
+      "East India Company",
+      "Sikh Empire"
+    ]
+  },
+  {
+    "id": "wd:Q583223",
+    "eventLabel": "Polish–Teutonic War of 1327–1332",
+    "startTime": "1327-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Duchy of Jawor",
+      "Teutonic Order",
+      "Kingdom of Bohemia",
+      "Duchy of Płock",
+      "Kingdom of Hungary",
+      "Grand Duchy of Lithuania",
+      "Masovia",
+      "United Kingdom of Poland"
+    ]
+  },
+  {
+    "id": "wd:Q598089",
+    "eventLabel": "Uskok War",
+    "startTime": "1615-12-01T00:00:00Z",
+    "locations": [
+      "Adriatic Sea"
+    ],
+    "participants": [
+      "Kingdom of England",
+      "Holy Roman Empire",
+      "Republic of Ragusa",
+      "Dutch Republic",
+      "Republic of Venice",
+      "Hispanic Monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q598774",
+    "eventLabel": "Polish–Swedish War of 1600–11",
+    "startTime": "1600-01-01T00:00:00Z",
+    "locations": [
+      "Estonia"
+    ],
+    "participants": [
+      "history of Sweden (1523–1611)",
+      "Polish–Lithuanian Commonwealth"
+    ]
+  },
+  {
+    "id": "wd:Q601811",
+    "eventLabel": "War of the Confederation",
+    "startTime": "1836-12-28T00:00:00Z",
+    "locations": [
+      "South America"
+    ],
+    "participants": [
+      "Peru–Bolivian Confederation",
+      "Chile",
+      "North Peru",
+      "Argentine Confederation"
+    ]
+  },
+  {
+    "id": "wd:Q604204",
+    "eventLabel": "Anglo-Spanish War of 1727–1729",
+    "startTime": "1727-02-11T00:00:00Z",
+    "locations": [
+      "West Indies"
+    ],
+    "participants": [
+      "Kingdom of Great Britain",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q605977",
+    "eventLabel": "War of the Fourth Coalition",
+    "startTime": "1806-01-01T00:00:00Z",
+    "locations": [
+      "East Prussia",
+      "Prussia",
+      "Poland",
+      "Sweden",
+      "Kingdom of Saxony"
+    ],
+    "participants": [
+      "Jérôme Bonaparte",
+      "Louis Bonaparte",
+      "Frederick William III of Prussia"
+    ]
+  },
+  {
+    "id": "wd:Q607645",
+    "eventLabel": "Bavarian War",
+    "startTime": "1459-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q609836",
+    "eventLabel": "Portuguese Colonial War",
+    "startTime": "1961-02-04T00:00:00Z",
+    "locations": [
+      "Portuguese Angola"
+    ],
+    "participants": [
+      "National Liberation Front of Angola",
+      "People's Movement for the Liberation of Angola",
+      "National Union for the Total Independence of Angola",
+      "African Party for the Independence of Guinea and Cape Verde",
+      "Front for the Liberation of the State of Cabinda",
+      "FRELIMO",
+      "Estado Novo"
+    ]
+  },
+  {
+    "id": "wd:Q611027",
+    "eventLabel": "Castellammarese War",
+    "startTime": "1930-01-01T00:00:00Z",
+    "locations": [
+      "New York City"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q611071",
+    "eventLabel": "Chadian–Libyan War",
+    "startTime": "1978-01-01T00:00:00Z",
+    "locations": [
+      "Chad"
+    ],
+    "participants": [
+      "Zaire",
+      "history of Libya under Muammar Gaddafi",
+      "Transitional Government of National Unity",
+      "France",
+      "Chad",
+      "Muammar Gaddafi",
+      "FROLINAT"
+    ]
+  },
+  {
+    "id": "wd:Q616846",
+    "eventLabel": "Anglo-Spanish War",
+    "startTime": "1762-01-01T00:00:00Z",
+    "locations": [
+      "Mosquitia",
+      "Philippines",
+      "Iberian Peninsula",
+      "Cuba"
+    ],
+    "participants": [
+      "Kingdom of Portugal",
+      "Kingdom of Great Britain",
+      "Kingdom of France",
+      "Filipinos",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q1352401",
+    "eventLabel": "Bombardment of Kagoshima",
+    "startTime": "1863-08-15T00:00:00Z",
+    "locations": [
+      "Kagoshima"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Satsuma Domain"
+    ]
+  },
+  {
+    "id": "wd:Q1354920",
+    "eventLabel": "Djiboutian–Eritrean border conflict",
+    "startTime": "2008-06-10T00:00:00Z",
+    "locations": [
+      "Ras Doumeira"
+    ],
+    "participants": [
+      "Djibouti",
+      "Eritrea"
+    ]
+  },
+  {
+    "id": "wd:Q1355145",
+    "eventLabel": "Italian War of 1494–1495",
+    "startTime": "1494-01-01T00:00:00Z",
+    "locations": [
+      "Italy"
+    ],
+    "participants": [
+      "Kingdom of Naples",
+      "Duchy of Milan",
+      "Kingdom of France"
+    ]
+  },
+  {
+    "id": "wd:Q1359846",
+    "eventLabel": "1893 Franco-Siamese crisis",
+    "startTime": "1893-07-13T00:00:00Z",
+    "locations": [
+      "French Indochina"
+    ],
+    "participants": [
+      "Rattanakosin Kingdom",
+      "French Third Republic"
+    ]
+  },
+  {
+    "id": "wd:Q1361199",
+    "eventLabel": "Conquest of the Khanate of Sibir",
+    "startTime": "1581-01-01T00:00:00Z",
+    "locations": [
+      "Siberia"
+    ],
+    "participants": [
+      "Tatars",
+      "Khanty people",
+      "Stroganov family",
+      "Shaybanids",
+      "Mansi people",
+      "Yermak Timofeyevich"
+    ]
+  },
+  {
+    "id": "wd:Q1361354",
+    "eventLabel": "Nine Years' War",
+    "startTime": "1593-05-01T00:00:00Z",
+    "locations": [
+      "Ireland"
+    ],
+    "participants": [
+      "Habsburg Spain",
+      "Gaelic Ireland",
+      "Kingdom of Ireland",
+      "Kingdom of England"
+    ]
+  },
+  {
+    "id": "wd:Q1361929",
+    "eventLabel": "Indonesia–Malaysia confrontation",
+    "startTime": "1963-01-20T00:00:00Z",
+    "locations": [
+      "Malay Peninsula"
+    ],
+    "participants": [
+      "Indonesia",
+      "Malaysia"
+    ]
+  },
+  {
+    "id": "wd:Q1362162",
+    "eventLabel": "First Carnatic War",
+    "startTime": "1746-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Kingdom of Great Britain",
+      "Kingdom of France",
+      "Nizam of Hyderabad"
+    ]
+  },
+  {
+    "id": "wd:Q1362205",
+    "eventLabel": "First Olynthian War",
+    "startTime": "-0381-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Sparta",
+      "Chalkidian League"
+    ]
+  },
+  {
+    "id": "wd:Q1362209",
+    "eventLabel": "First Anglo-Maratha War",
+    "startTime": "1775-01-01T00:00:00Z",
+    "locations": [
+      "Pune"
+    ],
+    "participants": [
+      "British Empire",
+      "Maratha Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1362238",
+    "eventLabel": "World War I outside Europe",
+    "startTime": "1914-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1366196",
+    "eventLabel": "Gothic War of 376–382",
+    "startTime": "0376-01-01T00:00:00Z",
+    "locations": [
+      "Thrace"
+    ],
+    "participants": [
+      "Alans",
+      "Greuthungi",
+      "Western Roman Empire",
+      "Huns",
+      "Byzantine Empire",
+      "Thervingi"
+    ]
+  },
+  {
+    "id": "wd:Q1367731",
+    "eventLabel": "Saudi–Yemeni War",
+    "startTime": "1934-03-01T00:00:00Z",
+    "locations": [
+      "Saudi Arabia"
+    ],
+    "participants": [
+      "Saudi Arabia",
+      "Kingdom of Yemen"
+    ]
+  },
+  {
+    "id": "wd:Q1367977",
+    "eventLabel": "Esopus Wars",
+    "startTime": "1659-09-01T00:00:00Z",
+    "locations": [
+      "New Netherland"
+    ],
+    "participants": [
+      "Dutch",
+      "Lenape"
+    ]
+  },
+  {
+    "id": "wd:Q1369423",
+    "eventLabel": "Toledo War",
+    "startTime": "1835-01-01T00:00:00Z",
+    "locations": [
+      "Michigan Territory"
+    ],
+    "participants": [
+      "Michigan Territory",
+      "Ohio"
+    ]
+  },
+  {
+    "id": "wd:Q1373706",
+    "eventLabel": "Ayutthayan–Cambodian War",
+    "startTime": "1591-01-01T00:00:00Z",
+    "locations": [
+      "Cambodia"
+    ],
+    "participants": [
+      "Post-Angkor Cambodia",
+      "Ayutthaya Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1377132",
+    "eventLabel": "Kieft's War",
+    "startTime": "1643-02-23T00:00:00Z",
+    "locations": [
+      "New York metropolitan area"
+    ],
+    "participants": [
+      "Mahican",
+      "New Netherland",
+      "Wappinger",
+      "Algonquian peoples",
+      "Mohawk",
+      "Lenape",
+      "Raritan tribe"
+    ]
+  },
+  {
+    "id": "wd:Q1382989",
+    "eventLabel": "Rogue River Wars",
+    "startTime": "1855-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Rogue River Indians",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q1413732",
+    "eventLabel": "Kashmir conflict",
+    "startTime": "1947-10-22T00:00:00Z",
+    "locations": [
+      "Kashmir"
+    ],
+    "participants": [
+      "Pakistan",
+      "All Parties Hurriyat Conference",
+      "India"
+    ]
+  },
+  {
+    "id": "wd:Q1418062",
+    "eventLabel": "Fourth Syrian War",
+    "startTime": "-0218-01-01T00:00:00Z",
+    "locations": [
+      "Syria"
+    ],
+    "participants": [
+      "Seleucid Empire",
+      "Ptolemaic Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1418582",
+    "eventLabel": "Russo-Persian War of 1722–23",
+    "startTime": "1722-06-18T00:00:00Z",
+    "locations": [
+      "Caucasus"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1419229",
+    "eventLabel": "Torstenson War",
+    "startTime": "1643-01-01T00:00:00Z",
+    "locations": [
+      "Denmark"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1420115",
+    "eventLabel": "Russo-Persian War of 1826–28",
+    "startTime": "1826-07-31T00:00:00Z",
+    "locations": [
+      "South Caucasus"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Qajar dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q1426479",
+    "eventLabel": "Siamese-Cambodian War of 1603",
+    "startTime": "1603-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Khmer Empire",
+      "Ayutthaya Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1429256",
+    "eventLabel": "War of the League of Cognac",
+    "startTime": "1526-01-01T00:00:00Z",
+    "locations": [
+      "Italy"
+    ],
+    "participants": [
+      "League of Cognac",
+      "Republic of Florence",
+      "Kingdom of England",
+      "Republic of Genoa",
+      "Duchy of Milan",
+      "Duchy of Mantua",
+      "Holy Roman Empire",
+      "Kingdom of France",
+      "Papal States",
+      "Republic of Venice",
+      "Kingdom of Navarre",
+      "Duchy of Ferrara",
+      "Habsburg Spain"
+    ]
+  },
+  {
+    "id": "wd:Q1432300",
+    "eventLabel": "War of Agis",
+    "startTime": "-0333-01-01T00:00:00Z",
+    "locations": [
+      "Peloponnese"
+    ],
+    "participants": [
+      "Macedonia",
+      "Sparta"
+    ]
+  },
+  {
+    "id": "wd:Q1434602",
+    "eventLabel": "Libyan–Egyptian War",
+    "startTime": "1977-07-21T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Egypt",
+      "Libya"
+    ]
+  },
+  {
+    "id": "wd:Q1441223",
+    "eventLabel": "Siamese-Burmese War of 1613–1618",
+    "startTime": "1613-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Taungoo dynasty",
+      "Siam"
+    ]
+  },
+  {
+    "id": "wd:Q632787",
+    "eventLabel": "Insurgency in the Maghreb",
+    "startTime": "2002-04-11T00:00:00Z",
+    "locations": [
+      "Maghreb"
+    ],
+    "participants": [
+      "Niger",
+      "Libya",
+      "Boko Haram",
+      "Ansar al-Sharia",
+      "al-Qaeda in the Islamic Maghreb",
+      "France",
+      "Tunisia",
+      "Islamic State",
+      "Mauritania",
+      "Mali",
+      "Al-Mourabitoun",
+      "Algeria",
+      "United Nations Multidimensional Integrated Stabilization Mission in Mali",
+      "Jama'at Nasr al-Islam wal Muslimin",
+      "Salafist Group for Preaching and Combat",
+      "Movement for Oneness and Jihad in West Africa",
+      "Ansar Dine",
+      "Chaambi Operations",
+      "Chad",
+      "Salafia Jihadia"
+    ]
+  },
+  {
+    "id": "wd:Q635020",
+    "eventLabel": "Third Carnatic War",
+    "startTime": "1756-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q635533",
+    "eventLabel": "Cambodian–Vietnamese War",
+    "startTime": "1977-04-30T00:00:00Z",
+    "locations": [
+      "Cambodia"
+    ],
+    "participants": [
+      "People's Republic of Kampuchea",
+      "Vietnam",
+      "Coalition Government of Democratic Kampuchea",
+      "Thailand",
+      "Democratic Kampuchea",
+      "Kampuchean United Front for National Salvation"
+    ]
+  },
+  {
+    "id": "wd:Q636365",
+    "eventLabel": "War of the League of Cambrai",
+    "startTime": "1508-02-01T00:00:00Z",
+    "locations": [
+      "Italian Peninsula",
+      "Iberian Peninsula",
+      "Kingdom of France",
+      "Kingdom of England"
+    ],
+    "participants": [
+      "Catholic Monarchy",
+      "Republic of Florence",
+      "Kingdom of England",
+      "Duchy of Milan",
+      "Kingdom of Scotland",
+      "Holy Roman Empire",
+      "Kingdom of France",
+      "Papal States",
+      "Old Swiss Confederacy",
+      "Republic of Venice",
+      "Kingdom of Navarre",
+      "Duchy of Ferrara"
+    ]
+  },
+  {
+    "id": "wd:Q638587",
+    "eventLabel": "Fifth Russo-Turkish War",
+    "startTime": "1736-01-01T00:00:00Z",
+    "locations": [
+      "Crimean Khanate"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Ottoman Empire",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q638850",
+    "eventLabel": "Smyrniote crusades",
+    "startTime": "1343-01-01T00:00:00Z",
+    "locations": [
+      "İzmir"
+    ],
+    "participants": [
+      "Kingdom of Cyprus",
+      "Knights Hospitaller",
+      "Papal States",
+      "Republic of Venice",
+      "Beylik of Aydın",
+      "Dauphiné"
+    ]
+  },
+  {
+    "id": "wd:Q641185",
+    "eventLabel": "Siamese–Vietnamese War of 1841–1845",
+    "startTime": "1841-01-01T00:00:00Z",
+    "locations": [
+      "Cambodia"
+    ],
+    "participants": [
+      "Rattanakosin Kingdom",
+      "Nguyen dynasty",
+      "Cambodia"
+    ]
+  },
+  {
+    "id": "wd:Q643925",
+    "eventLabel": "War of Dagestan",
+    "startTime": "1999-08-02T00:00:00Z",
+    "locations": [
+      "Dagestan"
+    ],
+    "participants": [
+      "Islamic Djamaat of Dagestan",
+      "Russia"
+    ]
+  },
+  {
+    "id": "wd:Q643987",
+    "eventLabel": "Perusine War",
+    "startTime": "-0040-01-01T00:00:00Z",
+    "locations": [
+      "Rome"
+    ],
+    "participants": [
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q644589",
+    "eventLabel": "Toyota War",
+    "startTime": "1986-12-16T00:00:00Z",
+    "locations": [
+      "Borkou-Ennedi-Tibesti Prefecture"
+    ],
+    "participants": [
+      "People's Armed Forces (Chad)",
+      "history of Libya under Muammar Gaddafi",
+      "Chadian National Armed Forces",
+      "France",
+      "Democratic Revolutionary Council"
+    ]
+  },
+  {
+    "id": "wd:Q646322",
+    "eventLabel": "Franco-Dutch War",
+    "startTime": "1672-04-06T00:00:00Z",
+    "locations": [
+      "East Indies",
+      "Western Europe",
+      "Mediterranean Sea",
+      "Atlantic Ocean"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q369893",
+    "eventLabel": "Battle of Angamos",
+    "startTime": "1879-10-08T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q370307",
+    "eventLabel": "Battle of Kandahar",
+    "startTime": "1880-09-01T00:00:00Z",
+    "locations": [
+      "Kandahar"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland"
+    ]
+  },
+  {
+    "id": "wd:Q370376",
+    "eventLabel": "Battle of Castricum",
+    "startTime": "1799-10-06T00:00:00Z",
+    "locations": [
+      "Q137926253",
+      "Castricum"
+    ],
+    "participants": [
+      "Kingdom of Great Britain"
+    ]
+  },
+  {
+    "id": "wd:Q370421",
+    "eventLabel": "Battle of Sződfalva",
+    "startTime": "1527-07-25T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q370671",
+    "eventLabel": "Battle of Franklin",
+    "startTime": "1864-11-30T00:00:00Z",
+    "locations": [
+      "Franklin Battlefield"
+    ],
+    "participants": [
+      "Army of Tennessee",
+      "Confederate States Army"
+    ]
+  },
+  {
+    "id": "wd:Q371298",
+    "eventLabel": "Battle of Meiktila and Mandalay",
+    "startTime": "1945-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q371409",
+    "eventLabel": "Battle of Stångebro",
+    "startTime": "1598-10-05T00:00:00Z",
+    "locations": [
+      "Linköping"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q371476",
+    "eventLabel": "Operation Scorch Sword",
+    "startTime": "1980-09-30T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q371620",
+    "eventLabel": "First Battle of Benghazi",
+    "startTime": "2011-02-15T00:00:00Z",
+    "locations": [
+      "Benghazi"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q373655",
+    "eventLabel": "Battle of Gaza (2007)",
+    "startTime": "2007-06-10T00:00:00Z",
+    "locations": [
+      "Gaza Strip"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q373857",
+    "eventLabel": "Battle of Mullaitivu",
+    "startTime": "2009-01-02T00:00:00Z",
+    "locations": [
+      "Mullaitivu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q376727",
+    "eventLabel": "Battle of Las Cumbres",
+    "startTime": "1862-04-28T00:00:00Z",
+    "locations": [
+      "Acultzingo Municipality"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q377681",
+    "eventLabel": "Battle of Oak Grove",
+    "startTime": "1862-06-25T00:00:00Z",
+    "locations": [
+      "Henrico County"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q378392",
+    "eventLabel": "Battle of A Shau",
+    "startTime": "1966-03-09T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q378957",
+    "eventLabel": "Battle of Ticinus",
+    "startTime": "-0217-11-01T00:00:00Z",
+    "locations": [
+      "Ticino"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q379280",
+    "eventLabel": "Battle of Mount Erice",
+    "startTime": "-0248-01-01T00:00:00Z",
+    "locations": [
+      "Sicily",
+      "Mount Pellegrino"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q379346",
+    "eventLabel": "Battle of Tippecanoe",
+    "startTime": "1811-11-07T00:00:00Z",
+    "locations": [
+      "Battle Ground"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q380067",
+    "eventLabel": "Battle of Trzciana",
+    "startTime": "1629-06-25T00:00:00Z",
+    "locations": [
+      "Trzciano, Pomeranian Voivodeship"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Holy Roman Empire",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q382967",
+    "eventLabel": "Siege of Damascus",
+    "startTime": "1148-07-31T00:00:00Z",
+    "locations": [
+      "Damascus"
+    ],
+    "participants": [
+      "Knights Templar",
+      "Zengid dynasty",
+      "Holy Roman Empire",
+      "Duchy of Swabia",
+      "Byzantine Empire",
+      "Kingdom of France",
+      "Knights Hospitaller",
+      "County of Flanders",
+      "Burid dynasty",
+      "Kingdom of Jerusalem"
+    ]
+  },
+  {
+    "id": "wd:Q383067",
+    "eventLabel": "Battle of Saragarhi",
+    "startTime": "1897-09-12T00:00:00Z",
+    "locations": [
+      "Saragarhi outpost",
+      "Tirah"
+    ],
+    "participants": [
+      "British Raj"
+    ]
+  },
+  {
+    "id": "wd:Q383614",
+    "eventLabel": "Battle of Kohima",
+    "startTime": "1944-04-04T00:00:00Z",
+    "locations": [
+      "Kohima"
+    ],
+    "participants": [
+      "Empire of Japan",
+      "United Kingdom",
+      "Nepal",
+      "British Raj"
+    ]
+  },
+  {
+    "id": "wd:Q384091",
+    "eventLabel": "Battle of Mukden",
+    "startTime": "1905-02-19T00:00:00Z",
+    "locations": [
+      "Shenyang"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q384413",
+    "eventLabel": "Battle of Bilin River",
+    "startTime": "1942-02-18T00:00:00Z",
+    "locations": [
+      "Bilin River"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q384680",
+    "eventLabel": "Battle of Hanko",
+    "startTime": "1941-06-22T00:00:00Z",
+    "locations": [
+      "Hanko Peninsula"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q384729",
+    "eventLabel": "Second Battle of Clusium",
+    "startTime": "-0081-01-01T00:00:00Z",
+    "locations": [
+      "Clusium"
+    ],
+    "participants": [
+      "optimates",
+      "populares"
+    ]
+  },
+  {
+    "id": "wd:Q385180",
+    "eventLabel": "Battle of the Yalu River",
+    "startTime": "1894-09-17T00:00:00Z",
+    "locations": [
+      "Korea Bay"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q385546",
+    "eventLabel": "Battle of Alasay",
+    "startTime": "2009-03-14T00:00:00Z",
+    "locations": [
+      "Alasay"
+    ],
+    "participants": [
+      "Taliban",
+      "Gulbuddin Hekmatyar",
+      "United States",
+      "Nicolas Le Nen",
+      "France",
+      "Hezb-e Islami Gulbuddin",
+      "Nicolas Belda",
+      "Afghanistan",
+      "Kapisa Combined Arms Battle Group"
+    ]
+  },
+  {
+    "id": "wd:Q385604",
+    "eventLabel": "Battle of Dara",
+    "startTime": "0530-06-01T00:00:00Z",
+    "locations": [
+      "Dara"
+    ],
+    "participants": [
+      "Sasanian Empire",
+      "Heruli",
+      "Lakhmids",
+      "Huns",
+      "Ghassanids",
+      "Byzantine Empire",
+      "Cadiseni"
+    ]
+  },
+  {
+    "id": "wd:Q386051",
+    "eventLabel": "Battle of Cuito Cuanavale",
+    "startTime": "1987-08-14T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q386578",
+    "eventLabel": "First Battle of Bedriacum",
+    "startTime": "0069-04-12T00:00:00Z",
+    "locations": [
+      "Cremona"
+    ],
+    "participants": [
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q386601",
+    "eventLabel": "Battle of Kaiserslautern",
+    "startTime": "1793-11-30T00:00:00Z",
+    "locations": [
+      "Kaiserslautern"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q387040",
+    "eventLabel": "Siege of 's-Hertogenbosch",
+    "startTime": "1629-04-30T00:00:00Z",
+    "locations": [
+      "Q2766547"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q387093",
+    "eventLabel": "Battle of Arnhem",
+    "startTime": "1944-09-17T00:00:00Z",
+    "locations": [
+      "Arnhem"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q387215",
+    "eventLabel": "Battle of Loano",
+    "startTime": "1795-11-22T00:00:00Z",
+    "locations": [
+      "Loano"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q387238",
+    "eventLabel": "Battle of Tlatelolco",
+    "startTime": "1473-01-01T00:00:00Z",
+    "locations": [
+      "Tlatelolco"
+    ],
+    "participants": [
+      "Aztec Triple Alliance",
+      "Tlatelolco"
+    ]
+  },
+  {
+    "id": "wd:Q388210",
+    "eventLabel": "Battle of Carabobo",
+    "startTime": "1821-06-24T00:00:00Z",
+    "locations": [
+      "Campo de Carabobo"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q388581",
+    "eventLabel": "Second Battle of Gaza",
+    "startTime": "1917-04-17T00:00:00Z",
+    "locations": [
+      "Gaza City"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q388689",
+    "eventLabel": "Battle of York",
+    "startTime": "1813-04-27T00:00:00Z",
+    "locations": [
+      "Toronto"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q389349",
+    "eventLabel": "Battle of Bussaco",
+    "startTime": "1810-09-27T00:00:00Z",
+    "locations": [
+      "Serra do Bussaco"
+    ],
+    "participants": [
+      "First French Empire",
+      "United Kingdom of Great Britain and Ireland",
+      "Kingdom of Portugal"
+    ]
+  },
+  {
+    "id": "wd:Q389540",
+    "eventLabel": "Battle of the Save",
+    "startTime": "0388-01-01T00:00:00Z",
+    "locations": [
+      "Sava"
+    ],
+    "participants": [
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q389932",
+    "eventLabel": "Battle of Messines",
+    "startTime": "1914-10-12T00:00:00Z",
+    "locations": [
+      "Mesen",
+      "Bikschote"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland"
+    ]
+  },
+  {
+    "id": "wd:Q390286",
+    "eventLabel": "Battle of Villaviciosa",
+    "startTime": "1710-12-10T00:00:00Z",
+    "locations": [
+      "Villaviciosa de Tajuña"
+    ],
+    "participants": [
+      "Kingdom of Great Britain"
+    ]
+  },
+  {
+    "id": "wd:Q390693",
+    "eventLabel": "Battle of Scimitar Hill",
+    "startTime": "1915-08-21T00:00:00Z",
+    "locations": [
+      "Suvla Bay"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q391087",
+    "eventLabel": "Battle of Cynoscephalae",
+    "startTime": "-0196-01-01T00:00:00Z",
+    "locations": [
+      "Thessaly"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q392213",
+    "eventLabel": "Siege of Orléans",
+    "startTime": "1428-10-30T00:00:00Z",
+    "locations": [
+      "Orléans"
+    ],
+    "participants": [
+      "Kingdom of France"
+    ]
+  },
+  {
+    "id": "wd:Q392538",
+    "eventLabel": "Battle of Sagrajas",
+    "startTime": "1086-10-23T00:00:00Z",
+    "locations": [
+      "Badajoz"
+    ],
+    "participants": [
+      "taifa",
+      "Almoravid dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q392797",
+    "eventLabel": "Battle of Pharsalus",
+    "startTime": "1277-01-01T00:00:00Z",
+    "locations": [
+      "Farsala"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q393299",
+    "eventLabel": "Battle of Vimy Ridge",
+    "startTime": "1917-04-09T00:00:00Z",
+    "locations": [
+      "Vimy"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "German Empire",
+      "Canada"
+    ]
+  },
+  {
+    "id": "wd:Q396501",
+    "eventLabel": "Battle of Lehola",
+    "startTime": "1215-01-01T00:00:00Z",
+    "locations": [
+      "Lõhavere"
+    ],
+    "participants": [
+      "Latvians",
+      "Livonian Brothers of the Sword",
+      "Estonians",
+      "Livonians"
+    ]
+  },
+  {
+    "id": "wd:Q398174",
+    "eventLabel": "Siege of Nicaea",
+    "startTime": "0727-01-01T00:00:00Z",
+    "locations": [
+      "Nicaea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q399224",
+    "eventLabel": "Battle of Camarón",
+    "startTime": "1863-04-30T00:00:00Z",
+    "locations": [
+      "Camarón de Tejeda"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q402237",
+    "eventLabel": "Battle of Zappolino",
+    "startTime": "1325-11-15T00:00:00Z",
+    "locations": [
+      "Valsamoggia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q402312",
+    "eventLabel": "Battle of Dettingen",
+    "startTime": "1743-06-27T00:00:00Z",
+    "locations": [
+      "Karlstein am Main"
+    ],
+    "participants": [
+      "Kingdom of Great Britain"
+    ]
+  },
+  {
+    "id": "wd:Q1187448",
+    "eventLabel": "Zenkunen War",
+    "startTime": "1051-01-01T00:00:00Z",
+    "locations": [
+      "Mutsu Province"
+    ],
+    "participants": [
+      "Abe clan",
+      "Minamoto no Yoriyoshi",
+      "Minamoto no Yoshiie"
+    ]
+  },
+  {
+    "id": "wd:Q1190696",
+    "eventLabel": "War of the Oranges",
+    "startTime": "1801-05-20T00:00:00Z",
+    "locations": [
+      "Alentejo",
+      "Rio Grande do Sul",
+      "Mato Grosso"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1192398",
+    "eventLabel": "Musket Wars",
+    "startTime": "1807-01-01T00:00:00Z",
+    "locations": [
+      "New Zealand"
+    ],
+    "participants": [
+      "Māori"
+    ]
+  },
+  {
+    "id": "wd:Q1195833",
+    "eventLabel": "Jiang Wei's Northern Expeditions",
+    "startTime": "0240-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1202331",
+    "eventLabel": "Germany Unification War",
+    "startTime": "1864-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Austria–Hungary",
+      "Kingdom of Italy",
+      "Prussia",
+      "Kingdom of Württemberg",
+      "North German Confederation",
+      "Kingdom of Bavaria",
+      "Grand Duchy of Baden",
+      "German Confederation",
+      "Denmark",
+      "Second French Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1207617",
+    "eventLabel": "Pequot War",
+    "startTime": "1636-07-01T00:00:00Z",
+    "locations": [
+      "New England"
+    ],
+    "participants": [
+      "Connecticut Colony",
+      "Massachusetts Bay Colony",
+      "Narragansett people",
+      "Plymouth Colony",
+      "Saybrook Colony",
+      "Pequot",
+      "Mohegan"
+    ]
+  },
+  {
+    "id": "wd:Q1208479",
+    "eventLabel": "Georgian–Ossetian conflict (1918–1920)",
+    "startTime": "1918-01-01T00:00:00Z",
+    "locations": [
+      "South Ossetia"
+    ],
+    "participants": [
+      "Democratic Republic of Georgia",
+      "Transcaucasian Democratic Federative Republic",
+      "Russian Soviet Federative Socialist Republic"
+    ]
+  },
+  {
+    "id": "wd:Q1209169",
+    "eventLabel": "War in Abkhazia",
+    "startTime": "1992-08-14T00:00:00Z",
+    "locations": [
+      "Abkhazia"
+    ],
+    "participants": [
+      "Republic of Abkhazia",
+      "Georgia",
+      "Ukrainian National Assembly – Ukrainian National Self Defence",
+      "Russia"
+    ]
+  },
+  {
+    "id": "wd:Q1209946",
+    "eventLabel": "Third Anglo-Burmese War",
+    "startTime": "1885-11-07T00:00:00Z",
+    "locations": [
+      "Myanmar"
+    ],
+    "participants": [
+      "Konbaung dynasty",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1218354",
+    "eventLabel": "War of the Three Sanchos",
+    "startTime": "1065-01-01T00:00:00Z",
+    "locations": [
+      "Province of Burgos",
+      "La Rioja"
+    ],
+    "participants": [
+      "Kingdom of Pamplona",
+      "Kingdom of Castile",
+      "Kingdom of Aragon"
+    ]
+  },
+  {
+    "id": "wd:Q1230787",
+    "eventLabel": "First Celtiberian War",
+    "startTime": "-0180-01-01T00:00:00Z",
+    "locations": [
+      "Hispania"
+    ],
+    "participants": [
+      "Celtiberians",
+      "Ancient Rome",
+      "Vaccaei"
+    ]
+  },
+  {
+    "id": "wd:Q1249250",
+    "eventLabel": "First Sacred War",
+    "startTime": "-0594-01-01T00:00:00Z",
+    "locations": [
+      "Cirrha"
+    ],
+    "participants": [
+      "Cirrha",
+      "Sicyon",
+      "Delphic amphictyony"
+    ]
+  },
+  {
+    "id": "wd:Q1249270",
+    "eventLabel": "Third Sacred War",
+    "startTime": "-0355-01-01T00:00:00Z",
+    "locations": [
+      "Phocis"
+    ],
+    "participants": [
+      "Thessaly",
+      "Boeotia",
+      "Locris",
+      "Classical Athens",
+      "Delphic amphictyony",
+      "Pherae",
+      "Thebes",
+      "Macedonia",
+      "Sparta",
+      "Phocis",
+      "Doris"
+    ]
+  },
+  {
+    "id": "wd:Q1259237",
+    "eventLabel": "Third Anglo-Afghan War",
+    "startTime": "1919-05-06T00:00:00Z",
+    "locations": [
+      "North-West Frontier Province (1901–1955)"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Afghanistan"
+    ]
+  },
+  {
+    "id": "wd:Q1262084",
+    "eventLabel": "Djiboutian Civil War",
+    "startTime": "1991-10-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Djibouti",
+      "Front for the Restoration of Unity and Democracy"
+    ]
+  },
+  {
+    "id": "wd:Q1265114",
+    "eventLabel": "Father Rale's War",
+    "startTime": "1722-07-25T00:00:00Z",
+    "locations": [
+      "New England"
+    ],
+    "participants": [
+      "Wolastoqiyik",
+      "Abenaki people",
+      "New England Colonies",
+      "Mi’kmaw",
+      "Wabanaki Confederacy",
+      "Mohawk",
+      "Pequawket"
+    ]
+  },
+  {
+    "id": "wd:Q1265861",
+    "eventLabel": "Great Illyrian Revolt",
+    "startTime": "0006-01-01T00:00:00Z",
+    "locations": [
+      "Illyricum"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1269777",
+    "eventLabel": "Dano-Swedish War of 1808-1809",
+    "startTime": "1808-03-14T00:00:00Z",
+    "locations": [
+      "Scandinavia"
+    ],
+    "participants": [
+      "Denmark–Norway",
+      "United Kingdom of Great Britain and Ireland",
+      "Sweden",
+      "Russian Empire",
+      "First French Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1271059",
+    "eventLabel": "Shifta War",
+    "startTime": "1963-01-01T00:00:00Z",
+    "locations": [
+      "North Eastern Province"
+    ],
+    "participants": [
+      "Somali Republic",
+      "Kenya"
+    ]
+  },
+  {
+    "id": "wd:Q1277593",
+    "eventLabel": "Dano-Swedish War",
+    "startTime": "1470-01-01T00:00:00Z",
+    "locations": [
+      "Baltic Sea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1289560",
+    "eventLabel": "Seventh French War of Religion",
+    "startTime": "1579-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1305130",
+    "eventLabel": "War of Saint Sabas",
+    "startTime": "1256-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Republic of Venice",
+      "Republic of Genoa"
+    ]
+  },
+  {
+    "id": "wd:Q1332160",
+    "eventLabel": "Indonesian National Revolution",
+    "startTime": "1945-08-17T00:00:00Z",
+    "locations": [
+      "Indonesia"
+    ],
+    "participants": [
+      "Indonesia",
+      "United Kingdom",
+      "British Empire",
+      "Kingdom of the Netherlands"
+    ]
+  },
+  {
+    "id": "wd:Q1337911",
+    "eventLabel": "Siamese-Cambodian War of 1622",
+    "startTime": "1622-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Siam"
+    ]
+  },
+  {
+    "id": "wd:Q1342568",
+    "eventLabel": "Third Anglo-Dutch War",
+    "startTime": "1672-01-01T00:00:00Z",
+    "locations": [
+      "North Sea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1348630",
+    "eventLabel": "Ridda Wars",
+    "startTime": "0632-01-01T00:00:00Z",
+    "locations": [
+      "Arabian Peninsula"
+    ],
+    "participants": [
+      "Rashidun Caliphate",
+      "Arabs"
+    ]
+  },
+  {
+    "id": "wd:Q1348785",
+    "eventLabel": "Basuto Gun War",
+    "startTime": "1880-01-01T00:00:00Z",
+    "locations": [
+      "South Africa"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1349425",
+    "eventLabel": "Spanish–Portuguese War of 1735-1737",
+    "startTime": "1735-10-14T00:00:00Z",
+    "locations": [
+      "Río de la Plata",
+      "Banda Oriental"
+    ],
+    "participants": [
+      "Kingdom of Portugal",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q1352215",
+    "eventLabel": "Polish–Russian War of 1792",
+    "startTime": "1792-05-18T00:00:00Z",
+    "locations": [
+      "Polish–Lithuanian Commonwealth"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Polish–Lithuanian Commonwealth",
+      "Targowica Confederation"
+    ]
+  },
+  {
+    "id": "wd:Q651008",
+    "eventLabel": "Corinthian War",
+    "startTime": "-0394-01-01T00:00:00Z",
+    "locations": [
+      "Ancient Greece"
+    ],
+    "participants": [
+      "history of Athens",
+      "Ancient Corinth",
+      "Peloponnesian League",
+      "Argos",
+      "Achaemenid Empire",
+      "Thebes",
+      "Sparta"
+    ]
+  },
+  {
+    "id": "wd:Q651277",
+    "eventLabel": "Rappenkrieg",
+    "startTime": "1612-07-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "House of Habsburg"
+    ]
+  },
+  {
+    "id": "wd:Q652284",
+    "eventLabel": "1982 Ethiopian–Somali Border War",
+    "startTime": "1982-06-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Derg",
+      "Somali Salvation Democratic Front",
+      "Somali Democratic Republic"
+    ]
+  },
+  {
+    "id": "wd:Q652285",
+    "eventLabel": "Indo-Pakistani War of 1947–1948",
+    "startTime": "1947-10-22T00:00:00Z",
+    "locations": [
+      "Kashmir",
+      "Jammu and Kashmir"
+    ],
+    "participants": [
+      "Dominion of India",
+      "Dominion of Pakistan"
+    ]
+  },
+  {
+    "id": "wd:Q653706",
+    "eventLabel": "Syro-Ephraimite War",
+    "startTime": "-0735-01-01T00:00:00Z",
+    "locations": [
+      "Palestine"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q654006",
+    "eventLabel": "Second Northern War",
+    "startTime": "1655-01-01T00:00:00Z",
+    "locations": [
+      "Denmark–Norway"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Principality of Transylvania",
+      "Denmark–Norway",
+      "Sweden",
+      "Dutch Republic",
+      "Tsardom of Russia",
+      "Margraviate of Brandenburg",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q655480",
+    "eventLabel": "Quasi-War",
+    "startTime": "1798-07-07T00:00:00Z",
+    "locations": [
+      "Atlantic Ocean"
+    ],
+    "participants": [
+      "Kingdom of Great Britain",
+      "French First Republic",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q657055",
+    "eventLabel": "Greco-Turkish War of 1897",
+    "startTime": "1897-04-17T00:00:00Z",
+    "locations": [
+      "Greece"
+    ],
+    "participants": [
+      "Kingdom of Greece",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q657967",
+    "eventLabel": "Second Barons' War",
+    "startTime": "1264-01-01T00:00:00Z",
+    "locations": [
+      "England"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q660004",
+    "eventLabel": "Second Russo-Turkish War",
+    "startTime": "1676-01-01T00:00:00Z",
+    "locations": [
+      "Chyhyryn"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q670984",
+    "eventLabel": "Rappenkrieg",
+    "startTime": "1612-07-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Prince-Bishopric of Basel"
+    ]
+  },
+  {
+    "id": "wd:Q673556",
+    "eventLabel": "War of the Reunions",
+    "startTime": "1683-10-26T00:00:00Z",
+    "locations": [
+      "Spanish Netherlands"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q676068",
+    "eventLabel": "War of Saint-Sardos",
+    "startTime": "1324-07-09T00:00:00Z",
+    "locations": [
+      "Duchy of Aquitaine"
+    ],
+    "participants": [
+      "France in the Middle Ages",
+      "Kingdom of England"
+    ]
+  },
+  {
+    "id": "wd:Q676907",
+    "eventLabel": "Wakarusa War",
+    "startTime": "1855-12-01T00:00:00Z",
+    "locations": [
+      "Douglas County"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q677316",
+    "eventLabel": "Social War of 91-87 BCE",
+    "startTime": "-0090-01-01T00:00:00Z",
+    "locations": [
+      "Italy"
+    ],
+    "participants": [
+      "Vestini",
+      "Ancient Rome",
+      "Frentani",
+      "Pompeii",
+      "Marsi",
+      "Picentes",
+      "Hirpini",
+      "Iapyges",
+      "Lucania",
+      "Socii",
+      "Venosa",
+      "Marrucini",
+      "Paeligni",
+      "Samnium"
+    ]
+  },
+  {
+    "id": "wd:Q616939",
+    "eventLabel": "Anglo-Egyptian War",
+    "startTime": "1882-07-01T00:00:00Z",
+    "locations": [
+      "Egypt"
+    ],
+    "participants": [
+      "British Raj",
+      "United Kingdom of Great Britain and Ireland",
+      "Tevfik Paşa",
+      "Ahmed ‘Urabi",
+      "Egypt",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q617070",
+    "eventLabel": "First Anglo-Mysore War",
+    "startTime": "1767-01-01T00:00:00Z",
+    "locations": [
+      "Indian subcontinent"
+    ],
+    "participants": [
+      "Kingdom of Mysore",
+      "Maratha Empire",
+      "Hyderabad State",
+      "Carnatic state",
+      "East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q617210",
+    "eventLabel": "Third Anglo-Maratha War",
+    "startTime": "1817-11-01T00:00:00Z",
+    "locations": [
+      "Maharashtra"
+    ],
+    "participants": [
+      "British Empire",
+      "Maratha Empire",
+      "East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q617281",
+    "eventLabel": "Danzig rebellion",
+    "startTime": "1576-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q617333",
+    "eventLabel": "Franco-Spanish War",
+    "startTime": "1635-05-19T00:00:00Z",
+    "locations": [
+      "Flanders"
+    ],
+    "participants": [
+      "Hispanic Monarchy",
+      "Holy Roman Empire",
+      "Kingdom of France"
+    ]
+  },
+  {
+    "id": "wd:Q617350",
+    "eventLabel": "Third Anglo-Mysore War",
+    "startTime": "1790-01-01T00:00:00Z",
+    "locations": [
+      "South India"
+    ],
+    "participants": [
+      "Kingdom of Mysore",
+      "Maratha Empire",
+      "Hyderabad State",
+      "Kingdom of France",
+      "East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q617772",
+    "eventLabel": "Anglo-Persian War",
+    "startTime": "1856-11-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "Qajar dynasty",
+      "East India Company",
+      "Emirate of Afghanistan"
+    ]
+  },
+  {
+    "id": "wd:Q617782",
+    "eventLabel": "Fourth Anglo-Mysore War",
+    "startTime": "1798-01-01T00:00:00Z",
+    "locations": [
+      "Indian subcontinent"
+    ],
+    "participants": [
+      "Kingdom of Mysore",
+      "Mughal Empire",
+      "Kingdom of Thiruvithamkoor",
+      "Hyderabad State",
+      "Carnatic state",
+      "East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q617827",
+    "eventLabel": "Apache Wars",
+    "startTime": "1849-01-01T00:00:00Z",
+    "locations": [
+      "Southwestern United States"
+    ],
+    "participants": [
+      "Apacheria",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q618066",
+    "eventLabel": "First Servile War",
+    "startTime": "-0134-01-01T00:00:00Z",
+    "locations": [
+      "Sicily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q620735",
+    "eventLabel": "Russo-Georgian War",
+    "startTime": "2008-08-07T00:00:00Z",
+    "locations": [
+      "Republic of Abkhazia",
+      "South Ossetia",
+      "Georgia"
+    ],
+    "participants": [
+      "Republic of Abkhazia",
+      "Georgia",
+      "South Ossetia",
+      "Russia"
+    ]
+  },
+  {
+    "id": "wd:Q623171",
+    "eventLabel": "Sino-Vietnamese War",
+    "startTime": "1979-02-17T00:00:00Z",
+    "locations": [
+      "North Vietnam"
+    ],
+    "participants": [
+      "Vietnam",
+      "People's Republic of China"
+    ]
+  },
+  {
+    "id": "wd:Q625133",
+    "eventLabel": "Aragonese Crusade",
+    "startTime": "1283-09-03T00:00:00Z",
+    "locations": [
+      "Principality of Catalonia"
+    ],
+    "participants": [
+      "Kingdom of Majorca",
+      "Republic of Genoa",
+      "Lordship of Albarracin",
+      "Kingdom of France",
+      "Papal States",
+      "Crown of Aragon",
+      "Kingdom of Naples",
+      "Kingdom of Navarre"
+    ]
+  },
+  {
+    "id": "wd:Q629965",
+    "eventLabel": "Russo-Swedish War of 1656–58",
+    "startTime": "1656-07-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q630259",
+    "eventLabel": "Byzantine–Ottoman wars",
+    "startTime": "1265-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q631163",
+    "eventLabel": "Deluge",
+    "startTime": "1655-01-01T00:00:00Z",
+    "locations": [
+      "Polish–Lithuanian Commonwealth"
+    ],
+    "participants": [
+      "Wallachia",
+      "Cossack Hetmanate",
+      "Polish–Lithuanian Commonwealth",
+      "Crimean Khanate",
+      "Principality of Moldavia",
+      "Principality of Transylvania",
+      "Denmark–Norway",
+      "Swedish Empire",
+      "Grand Duchy of Lithuania",
+      "Kingdom of Hungary",
+      "Dutch Republic",
+      "Tsardom of Russia",
+      "Brandenburg-Prussia",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q631795",
+    "eventLabel": "Kalmar War",
+    "startTime": "1611-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q631799",
+    "eventLabel": "First Russo-Turkish War",
+    "startTime": "1568-01-01T00:00:00Z",
+    "locations": [
+      "Astrakhan"
+    ],
+    "participants": [
+      "Tsardom of Russia",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q631991",
+    "eventLabel": "Russo-Polish War",
+    "startTime": "1654-01-01T00:00:00Z",
+    "locations": [
+      "Europe"
+    ],
+    "participants": [
+      "Cossack Hetmanate",
+      "Tsardom of Russia",
+      "Polish–Lithuanian Commonwealth",
+      "Crimean Khanate"
+    ]
+  },
+  {
+    "id": "wd:Q632313",
+    "eventLabel": "Dano-Swedish War",
+    "startTime": "1657-01-01T00:00:00Z",
+    "locations": [
+      "Denmark"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q403416",
+    "eventLabel": "Battle of Pliska",
+    "startTime": "0811-07-30T00:00:00Z",
+    "locations": [
+      "Pliska"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q404561",
+    "eventLabel": "Battle of Koniecpol",
+    "startTime": "1708-11-21T00:00:00Z",
+    "locations": [
+      "Koniecpol"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q404761",
+    "eventLabel": "Battle of Saint-Dizier",
+    "startTime": "1814-03-26T00:00:00Z",
+    "locations": [
+      "Saint-Dizier"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q425535",
+    "eventLabel": "Battle of Hakadal",
+    "startTime": "0860-01-01T00:00:00Z",
+    "locations": [
+      "Hakadal"
+    ],
+    "participants": [
+      "Kingdom of Vestfold",
+      "Álfheimr"
+    ]
+  },
+  {
+    "id": "wd:Q425617",
+    "eventLabel": "Battle of Verneuil",
+    "startTime": "1424-08-17T00:00:00Z",
+    "locations": [
+      "Piseux"
+    ],
+    "participants": [
+      "Kingdom of England"
+    ]
+  },
+  {
+    "id": "wd:Q425773",
+    "eventLabel": "Battle of Guilford Court House",
+    "startTime": "1781-03-15T00:00:00Z",
+    "locations": [
+      "Greensboro"
+    ],
+    "participants": [
+      "Kingdom of Great Britain",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q426026",
+    "eventLabel": "Battle of Laon",
+    "startTime": "1814-03-09T00:00:00Z",
+    "locations": [
+      "Laon"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q426099",
+    "eventLabel": "Siege of Antwerp",
+    "startTime": "1914-09-28T00:00:00Z",
+    "locations": [
+      "Antwerp"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q426227",
+    "eventLabel": "Third Battle of Ypres",
+    "startTime": "1917-07-31T00:00:00Z",
+    "locations": [
+      "Passendale"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q426926",
+    "eventLabel": "Battle of Warsaw",
+    "startTime": "1656-07-28T00:00:00Z",
+    "locations": [
+      "Warsaw"
+    ],
+    "participants": [
+      "Polish–Lithuanian Commonwealth",
+      "Crimean Khanate",
+      "Sweden",
+      "Brandenburg-Prussia"
+    ]
+  },
+  {
+    "id": "wd:Q427565",
+    "eventLabel": "Battle of Lade",
+    "startTime": "-0493-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q427853",
+    "eventLabel": "Battle of Capua",
+    "startTime": "-0211-01-01T00:00:00Z",
+    "locations": [
+      "Capua"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q427891",
+    "eventLabel": "Battle of Fort Ligonier",
+    "startTime": "1758-10-12T00:00:00Z",
+    "locations": [
+      "Fort Ligonier"
+    ],
+    "participants": [
+      "Kingdom of Great Britain"
+    ]
+  },
+  {
+    "id": "wd:Q428035",
+    "eventLabel": "Battle of Millesimo",
+    "startTime": "1796-04-13T00:00:00Z",
+    "locations": [
+      "Millesimo"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q428280",
+    "eventLabel": "Battle of Pont-Barré",
+    "startTime": "1793-09-20T00:00:00Z",
+    "locations": [
+      "Saint-Lambert-du-Lattay"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q428369",
+    "eventLabel": "Battle of Nagashino",
+    "startTime": "1575-07-08T00:00:00Z",
+    "locations": [
+      "Nagashino Castle"
+    ],
+    "participants": [
+      "Oda Nobunaga",
+      "Takeda Katsuyori"
+    ]
+  },
+  {
+    "id": "wd:Q428851",
+    "eventLabel": "Second Battle of Solskjel",
+    "startTime": "0870-01-01T00:00:00Z",
+    "locations": [
+      "Solskjelsøya"
+    ],
+    "participants": [
+      "Kingdom of Fjordane",
+      "Kingdom of Vestfold",
+      "Kingdom of Sunnmøre",
+      "Kingdom of Nordmøre"
+    ]
+  },
+  {
+    "id": "wd:Q428972",
+    "eventLabel": "Battle of Wittstock",
+    "startTime": "1636-10-04T00:00:00Z",
+    "locations": [
+      "Wittstock/Dosse"
+    ],
+    "participants": [
+      "Holy Roman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q429655",
+    "eventLabel": "Battle of Cedar Mountain",
+    "startTime": "1862-08-09T00:00:00Z",
+    "locations": [
+      "Culpeper County"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q431205",
+    "eventLabel": "Battle of Cunaxa",
+    "startTime": "-0400-01-01T00:00:00Z",
+    "locations": [
+      "Cunaxa"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q431767",
+    "eventLabel": "Battle of Zornoza",
+    "startTime": "1808-10-31T00:00:00Z",
+    "locations": [
+      "Amorebieta-Etxano"
+    ],
+    "participants": [
+      "First French Empire",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q431849",
+    "eventLabel": "Battle of Stormberg",
+    "startTime": "1899-12-10T00:00:00Z",
+    "locations": [
+      "Chris Hani District Municipality"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland"
+    ]
+  },
+  {
+    "id": "wd:Q432427",
+    "eventLabel": "Battle of Fort Tabarsi",
+    "startTime": "1848-10-10T00:00:00Z",
+    "locations": [
+      "Persis"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q440331",
+    "eventLabel": "Battle of Kampinos Forest",
+    "startTime": "1939-09-09T00:00:00Z",
+    "locations": [
+      "Kampinos Forest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q440402",
+    "eventLabel": "Battle of Radom",
+    "startTime": "1939-09-08T00:00:00Z",
+    "locations": [
+      "Iłża"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q443057",
+    "eventLabel": "Battle of the Caribbean",
+    "startTime": "1941-01-01T00:00:00Z",
+    "locations": [
+      "Gulf of Mexico",
+      "Caribbean Sea",
+      "Antilles"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q443501",
+    "eventLabel": "Battle of Neuwied",
+    "startTime": "1797-04-18T00:00:00Z",
+    "locations": [
+      "Neuwied"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q443587",
+    "eventLabel": "Battle of Mława",
+    "startTime": "1939-09-01T00:00:00Z",
+    "locations": [
+      "Uniszki Zawadzkie"
+    ],
+    "participants": [
+      "Juliusz Levittoux",
+      "Michał Bylina",
+      "Tadeusz Ptaszycki",
+      "Kazimierz Weryński",
+      "Tadeusz Sulima",
+      "Franciszek Ossowski",
+      "Franciszek Dudziński",
+      "Wilhelm Lawicz-Liszka",
+      "Emil Krukowicz-Przedrzymirski",
+      "Stanisław Weber",
+      "Q11763982",
+      "Stanisław Ślesicki",
+      "Kazimierz Marian Dudziński",
+      "Władysław Anders",
+      "Stanisław Sosabowski",
+      "Apolinary Rybicki",
+      "Georg von Küchler",
+      "Leon Sulkiewicz"
+    ]
+  },
+  {
+    "id": "wd:Q444201",
+    "eventLabel": "Battle of Autun",
+    "startTime": "0532-01-01T00:00:00Z",
+    "locations": [
+      "Autun"
+    ],
+    "participants": [
+      "Merovingian dynasty",
+      "Burgundians"
+    ]
+  },
+  {
+    "id": "wd:Q444590",
+    "eventLabel": "Battle of Faesulae",
+    "startTime": "0406-01-01T00:00:00Z",
+    "locations": [
+      "Faesulae"
+    ],
+    "participants": [
+      "Huns",
+      "Goths",
+      "Western Roman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q445663",
+    "eventLabel": "Battle of Saladen",
+    "startTime": "1703-03-29T00:00:00Z",
+    "locations": [
+      "Europe"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q445710",
+    "eventLabel": "Battle of Kletsk",
+    "startTime": "1706-04-30T00:00:00Z",
+    "locations": [
+      "Klyetsk"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q446410",
+    "eventLabel": "Battle of the Leitha River",
+    "startTime": "1246-06-22T00:00:00Z",
+    "locations": [
+      "Leitha"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q451404",
+    "eventLabel": "Battle of St. Jakob an der Sihl",
+    "startTime": "1443-07-31T00:00:00Z",
+    "locations": [
+      "Zurich"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q451711",
+    "eventLabel": "Battle of Carnifex Ferry",
+    "startTime": "1861-09-10T00:00:00Z",
+    "locations": [
+      "Nicholas County"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q451853",
+    "eventLabel": "Battle of St. Jakob an der Birs",
+    "startTime": "1444-09-04T00:00:00Z",
+    "locations": [
+      "Basel"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q453870",
+    "eventLabel": "Battle on the Raxa",
+    "startTime": "0955-10-21T00:00:00Z",
+    "locations": [
+      "Mecklenburg-Vorpommern"
+    ],
+    "participants": [
+      "Obotrites",
+      "Rani",
+      "Veleti",
+      "Kingdom of Germany"
+    ]
+  },
+  {
+    "id": "wd:Q456993",
+    "eventLabel": "Siege of Jerusalem",
+    "startTime": "1099-06-13T00:00:00Z",
+    "locations": [
+      "Jerusalem"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q459447",
+    "eventLabel": "Siege of Yorktown",
+    "startTime": "1781-09-28T00:00:00Z",
+    "locations": [
+      "Yorktown"
+    ],
+    "participants": [
+      "2nd Canadian Regiment",
+      "United States",
+      "Principality of Ansbach",
+      "Loyalist",
+      "Kingdom of Great Britain",
+      "Kingdom of France",
+      "Landgraviate of Hesse-Kassel"
+    ]
+  },
+  {
+    "id": "wd:Q766437",
+    "eventLabel": "Rif War",
+    "startTime": "1911-06-08T00:00:00Z",
+    "locations": [
+      "Rif"
+    ],
+    "participants": [
+      "Republic of the Rif",
+      "Spain under the Restoration",
+      "French Third Republic",
+      "Riffian people"
+    ]
+  },
+  {
+    "id": "wd:Q768496",
+    "eventLabel": "Banana Wars",
+    "startTime": "1898-01-01T00:00:00Z",
+    "locations": [
+      "Central America"
+    ],
+    "participants": [
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q772814",
+    "eventLabel": "Caste War of Yucatán",
+    "startTime": "1847-01-01T00:00:00Z",
+    "locations": [
+      "Yucatan Peninsula"
+    ],
+    "participants": [
+      "Mexico",
+      "United Kingdom of Great Britain and Ireland",
+      "Chan Santa Cruz",
+      "British Honduras",
+      "Republic of Yucatán"
+    ]
+  },
+  {
+    "id": "wd:Q773192",
+    "eventLabel": "Lowry War",
+    "startTime": "1864-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Henry Berry Lowrie"
+    ]
+  },
+  {
+    "id": "wd:Q777345",
+    "eventLabel": "Mad War",
+    "startTime": "1485-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of France"
+    ],
+    "participants": [
+      "Duchy of Brittany",
+      "Angoumois",
+      "Principality of Orange",
+      "Kingdom of France",
+      "Duchy of Lorraine",
+      "Albret"
+    ]
+  },
+  {
+    "id": "wd:Q780845",
+    "eventLabel": "Franco-Thai War",
+    "startTime": "1940-10-01T00:00:00Z",
+    "locations": [
+      "French Indochina"
+    ],
+    "participants": [
+      "Vichy France",
+      "Thailand"
+    ]
+  },
+  {
+    "id": "wd:Q786595",
+    "eventLabel": "2007 Lebanon conflict",
+    "startTime": "2007-05-20T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q796498",
+    "eventLabel": "Third Indochina War",
+    "startTime": "1975-05-01T00:00:00Z",
+    "locations": [
+      "Southeast Asia",
+      "Vietnam",
+      "Laos",
+      "Thailand",
+      "Cambodia",
+      "China",
+      "People's Republic of China",
+      "Mainland Southeast Asia"
+    ],
+    "participants": [
+      "Hmong people",
+      "German Democratic Republic",
+      "Thailand",
+      "Polish People's Republic",
+      "Malaysia",
+      "Cambodia",
+      "China",
+      "Democratic Kampuchea",
+      "Khmer Rouge",
+      "People's Socialist Republic of Albania",
+      "Singapore",
+      "Vietnam",
+      "Cuba",
+      "North Korea",
+      "People's Republic of China",
+      "Soviet Union",
+      "United States",
+      "Hungarian People's Republic",
+      "United Kingdom",
+      "India",
+      "Canada",
+      "Laos"
+    ]
+  },
+  {
+    "id": "wd:Q318250",
+    "eventLabel": "Ogaden War",
+    "startTime": "1977-07-23T00:00:00Z",
+    "locations": [
+      "Ethiopia",
+      "Ogaden"
+    ],
+    "participants": [
+      "Soviet Union",
+      "Western Somali Liberation Front",
+      "South Yemen",
+      "Derg",
+      "Somali Democratic Republic"
+    ]
+  },
+  {
+    "id": "wd:Q319198",
+    "eventLabel": "Saxon feud",
+    "startTime": "1514-01-27T00:00:00Z",
+    "locations": [
+      "Friesland"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q320755",
+    "eventLabel": "War of Metz",
+    "startTime": "1324-01-01T00:00:00Z",
+    "locations": [
+      "Metzgau"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q322607",
+    "eventLabel": "War of Attrition",
+    "startTime": "1967-07-01T00:00:00Z",
+    "locations": [
+      "Sinai Peninsula"
+    ],
+    "participants": [
+      "Israel",
+      "Jordan",
+      "Syria",
+      "Soviet Union",
+      "Cuba",
+      "Egypt",
+      "Palestine Liberation Organization"
+    ]
+  },
+  {
+    "id": "wd:Q324438",
+    "eventLabel": "War of the Pyrenees",
+    "startTime": "1793-03-07T00:00:00Z",
+    "locations": [
+      "Pyrenees"
+    ],
+    "participants": [
+      "French First Republic",
+      "Émigré armies of the French Revolutionary Wars",
+      "Kingdom of Portugal",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q325314",
+    "eventLabel": "Tecumseh's War",
+    "startTime": "1810-08-01T00:00:00Z",
+    "locations": [
+      "Midwestern United States"
+    ],
+    "participants": [
+      "Tecumseh's Confederacy",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q327237",
+    "eventLabel": "Kivu conflict",
+    "startTime": "2004-06-02T00:00:00Z",
+    "locations": [
+      "North Kivu",
+      "Kivu",
+      "South Kivu"
+    ],
+    "participants": [
+      "March 23 Movement",
+      "Alliance of Patriots for a Free and Sovereign Congo",
+      "Zimbabwe",
+      "Angola",
+      "CODECO",
+      "National Congress for the Defence of the People",
+      "Democratic Forces for the Liberation of Rwanda",
+      "Botswana",
+      "United Nations Organization Stabilization Mission in the Democratic Republic of the Congo",
+      "Democratic Republic of the Congo",
+      "National Forces of Liberation"
+    ]
+  },
+  {
+    "id": "wd:Q327513",
+    "eventLabel": "Byzantine–Genoese War of 1348–1349",
+    "startTime": "1348-01-01T00:00:00Z",
+    "locations": [
+      "Aegean Sea"
+    ],
+    "participants": [
+      "Republic of Genoa",
+      "Byzantine Empire"
+    ]
+  },
+  {
+    "id": "wd:Q329203",
+    "eventLabel": "First Boer War",
+    "startTime": "1880-12-20T00:00:00Z",
+    "locations": [
+      "Transvaal Colony"
+    ],
+    "participants": [
+      "George Pomeroy Colley",
+      "Piet Cronjé",
+      "United Kingdom of Great Britain and Ireland",
+      "Piet Joubert",
+      "South African Republic",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q333023",
+    "eventLabel": "Teutonic takeover of Danzig",
+    "startTime": "1308-11-21T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Piast dynasty",
+      "Margraviate of Brandenburg",
+      "Teutonic Order"
+    ]
+  },
+  {
+    "id": "wd:Q356920",
+    "eventLabel": "War of the Golden Stool",
+    "startTime": "1900-03-01T00:00:00Z",
+    "locations": [
+      "Ashanti Region"
+    ],
+    "participants": [
+      "Ashanti Empire",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q368594",
+    "eventLabel": "Banjarmasin War",
+    "startTime": "1859-01-01T00:00:00Z",
+    "locations": [
+      "Kalimantan"
+    ],
+    "participants": [
+      "Dutch Empire",
+      "Sultanate of Banjar"
+    ]
+  },
+  {
+    "id": "wd:Q1520241",
+    "eventLabel": "Yamasee War",
+    "startTime": "1715-01-01T00:00:00Z",
+    "locations": [
+      "South Carolina"
+    ],
+    "participants": [
+      "Province of Carolina",
+      "Cherokee",
+      "Waxhaw tribe",
+      "Santee tribe",
+      "Catawba people"
+    ]
+  },
+  {
+    "id": "wd:Q1527665",
+    "eventLabel": "War of the Mantuan Succession",
+    "startTime": "1628-01-01T00:00:00Z",
+    "locations": [
+      "Northern Italy"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1533828",
+    "eventLabel": "Roman–Parthian War of 58–63",
+    "startTime": "0058-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Armenia"
+    ],
+    "participants": [
+      "Ancient Rome",
+      "Kingdom of Armenia",
+      "Parthian Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1536533",
+    "eventLabel": "Colombian-Peruvian War",
+    "startTime": "1932-09-01T00:00:00Z",
+    "locations": [
+      "Colombia–Peru border",
+      "Leticia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1540737",
+    "eventLabel": "Hispano-Moroccan War",
+    "startTime": "1859-10-22T00:00:00Z",
+    "locations": [
+      "Morocco"
+    ],
+    "participants": [
+      "Sharifian Empire",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q1545405",
+    "eventLabel": "New Zealand Wars",
+    "startTime": "1845-01-01T00:00:00Z",
+    "locations": [
+      "New Zealand"
+    ],
+    "participants": [
+      "Māori",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1546544",
+    "eventLabel": "Peach Tree War",
+    "startTime": "1655-09-15T00:00:00Z",
+    "locations": [
+      "Pavonia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1552718",
+    "eventLabel": "Granada War",
+    "startTime": "1482-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Order of Alcántara",
+      "Order of Calatrava",
+      "Catholic Monarchy",
+      "Swiss mercenaries",
+      "Order of Montesa",
+      "Emirate of Granada",
+      "Order of Santiago"
+    ]
+  },
+  {
+    "id": "wd:Q1559103",
+    "eventLabel": "Mainz Diocesan Feud",
+    "startTime": "1461-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Electorate of Mainz",
+      "Free City of Mainz"
+    ]
+  },
+  {
+    "id": "wd:Q1560725",
+    "eventLabel": "Münster Diocesan Feud",
+    "startTime": "1450-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1604816",
+    "eventLabel": "Lithuanian–Soviet War",
+    "startTime": "1918-12-01T00:00:00Z",
+    "locations": [
+      "Lithuania"
+    ],
+    "participants": [
+      "Weimar Republic",
+      "Lithuania",
+      "Russian Soviet Federative Socialist Republic",
+      "Lithuanian–Byelorussian Soviet Socialist Republic"
+    ]
+  },
+  {
+    "id": "wd:Q1615804",
+    "eventLabel": "Hessian War",
+    "startTime": "1567-01-01T00:00:00Z",
+    "locations": [
+      "Upper Hesse"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1615914",
+    "eventLabel": "Hessian Brotherhood War",
+    "startTime": "1469-01-01T00:00:00Z",
+    "locations": [
+      "Hesse"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1616064",
+    "eventLabel": "Mithridatic Wars",
+    "startTime": "-0087-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": [
+      "Ancient Rome",
+      "Kingdom of Pontus"
+    ]
+  },
+  {
+    "id": "wd:Q1632880",
+    "eventLabel": "Burmese–Siamese War of 1759–60",
+    "startTime": "1759-12-01T00:00:00Z",
+    "locations": [
+      "Tanintharyi Region"
+    ],
+    "participants": [
+      "Konbaung dynasty",
+      "Ayutthaya Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1634776",
+    "eventLabel": "Russo-Swedish War of 1590–1595",
+    "startTime": "1590-01-01T00:00:00Z",
+    "locations": [
+      "Baltic Sea"
+    ],
+    "participants": [
+      "Tsardom of Russia",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q1640107",
+    "eventLabel": "Ifni War",
+    "startTime": "1957-10-23T00:00:00Z",
+    "locations": [
+      "Spanish Sahara"
+    ],
+    "participants": [
+      "French Fourth Republic",
+      "Francoist Spain",
+      "Moroccan Army of Liberation"
+    ]
+  },
+  {
+    "id": "wd:Q1647381",
+    "eventLabel": "Third Illyro-Roman War",
+    "startTime": "-0167-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1647768",
+    "eventLabel": "First Mithridatic War",
+    "startTime": "-0088-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1669192",
+    "eventLabel": "Fourth Sacred War",
+    "startTime": "-0338-01-01T00:00:00Z",
+    "locations": [
+      "Phocis",
+      "Boeotia"
+    ],
+    "participants": [
+      "Epidaurus",
+      "Achaea",
+      "Ancient Corinth",
+      "Argos",
+      "Troezen",
+      "Classical Athens",
+      "Megara",
+      "Ancient Thessaly",
+      "Chalcis",
+      "Acarnania",
+      "Thebes",
+      "Macedonia",
+      "Phocis",
+      "Arcadia"
+    ]
+  },
+  {
+    "id": "wd:Q1672808",
+    "eventLabel": "Irish Confederate Wars",
+    "startTime": "1641-10-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Ireland"
+    ],
+    "participants": [
+      "Cavalier",
+      "Confederate Ireland",
+      "Roundhead"
+    ]
+  },
+  {
+    "id": "wd:Q1676845",
+    "eventLabel": "Boer Wars",
+    "startTime": "1899-10-11T00:00:00Z",
+    "locations": [
+      "South Africa"
+    ],
+    "participants": [
+      "South African Republic",
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1717438",
+    "eventLabel": "Swedish invasion of Brandenburg",
+    "startTime": "1674-12-25T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Holy Roman Empire",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q1747429",
+    "eventLabel": "Hungarian-Czechoslovak-România War",
+    "startTime": "1918-12-01T00:00:00Z",
+    "locations": [
+      "Hungary"
+    ],
+    "participants": [
+      "Hungarian Soviet Republic",
+      "First Czechoslovak Republic",
+      "First Hungarian Republic"
+    ]
+  },
+  {
+    "id": "wd:Q1758978",
+    "eventLabel": "Burmese–Siamese War of 1775–76",
+    "startTime": "1775-10-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Konbaung dynasty",
+      "Thonburi Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q1760930",
+    "eventLabel": "Paquisha War",
+    "startTime": "1981-01-28T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Ecuador",
+      "Ecuadorian Roldosist Party"
+    ]
+  },
+  {
+    "id": "wd:Q1764124",
+    "eventLabel": "Third Mithridatic War",
+    "startTime": "-0072-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": [
+      "Odrysian kingdom",
+      "Ancient Rome",
+      "Kingdom of Cappadocia",
+      "Bosporan Kingdom",
+      "Kingdom of Pontus"
+    ]
+  },
+  {
+    "id": "wd:Q1771899",
+    "eventLabel": "Reichskrieg",
+    "startTime": "1311-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Eberhard I, Count of Württemberg",
+      "free imperial city"
+    ]
+  },
+  {
+    "id": "wd:Q862440",
+    "eventLabel": "Byzantine–Georgian Wars",
+    "startTime": "1014-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q864847",
+    "eventLabel": "Second Zhili–Fengtian War",
+    "startTime": "1924-09-15T00:00:00Z",
+    "locations": [
+      "North China"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q869045",
+    "eventLabel": "Queen Anne's War",
+    "startTime": "1702-03-08T00:00:00Z",
+    "locations": [
+      "North America"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q870077",
+    "eventLabel": "Transalpine campaigns of the Old Swiss Confederacy",
+    "startTime": "1403-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q870196",
+    "eventLabel": "Russo-Swedish War of 1788–1790",
+    "startTime": "1788-06-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Russian Empire",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q870205",
+    "eventLabel": "Bündner Wirren",
+    "startTime": "1618-01-01T00:00:00Z",
+    "locations": [
+      "Grison Alps"
+    ],
+    "participants": [
+      "Duchy of Savoy",
+      "Holy Roman Empire",
+      "Three Leagues",
+      "Kingdom of France",
+      "Republic of Venice",
+      "Hispanic Monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q879980",
+    "eventLabel": "Black Hawk War",
+    "startTime": "1832-05-01T00:00:00Z",
+    "locations": [
+      "Michigan Territory",
+      "Illinois"
+    ],
+    "participants": [
+      "Potawatomi",
+      "Sioux",
+      "United States",
+      "Menominee",
+      "Ho-Chunk",
+      "British Band"
+    ]
+  },
+  {
+    "id": "wd:Q880629",
+    "eventLabel": "Black War",
+    "startTime": "1820-01-01T00:00:00Z",
+    "locations": [
+      "Tasmania"
+    ],
+    "participants": [
+      "British Empire"
+    ]
+  },
+  {
+    "id": "wd:Q886263",
+    "eventLabel": "Flower War",
+    "startTime": "1454-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Aztec Empire",
+      "Atlixco",
+      "Tlaxcala",
+      "Huejotzingo",
+      "Cholula"
+    ]
+  },
+  {
+    "id": "wd:Q887684",
+    "eventLabel": "Muslim conquest of Persia",
+    "startTime": "0633-01-01T00:00:00Z",
+    "locations": [
+      "Sasanian Empire",
+      "Khorasan",
+      "Arab Iraq",
+      "Persian Iraq",
+      "Makran",
+      "Azerbaijan",
+      "Fars (land)"
+    ],
+    "participants": [
+      "Arab-Christians",
+      "Sasanian Empire",
+      "House of Mihrān",
+      "Rashidun Caliphate",
+      "House of Ispahbudhan",
+      "Hephthalites",
+      "Dabuyid dynasty",
+      "Byzantine Empire",
+      "House of Karen"
+    ]
+  },
+  {
+    "id": "wd:Q894486",
+    "eventLabel": "War of the Straits",
+    "startTime": "1350-01-01T00:00:00Z",
+    "locations": [
+      "Bosporus Strait",
+      "Mediterranean Sea"
+    ],
+    "participants": [
+      "Duchy of the Archipelago",
+      "Republic of Genoa",
+      "Judicate of Arborea",
+      "Ottoman Empire",
+      "Byzantine Empire",
+      "Crown of Aragon",
+      "Republic of Venice",
+      "Beylik of Aydın"
+    ]
+  },
+  {
+    "id": "wd:Q706428",
+    "eventLabel": "Goryeo–Khitan War",
+    "startTime": "0993-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Emperor Shengzong of Liao",
+      "Hyeonjong",
+      "Seongjong"
+    ]
+  },
+  {
+    "id": "wd:Q710709",
+    "eventLabel": "Silla–Tang War",
+    "startTime": "0670-01-01T00:00:00Z",
+    "locations": [
+      "Korean Peninsula"
+    ],
+    "participants": [
+      "Tang dynasty",
+      "Silla"
+    ]
+  },
+  {
+    "id": "wd:Q714557",
+    "eventLabel": "Kalinga War",
+    "startTime": "-0261-01-01T00:00:00Z",
+    "locations": [
+      "Kalinga"
+    ],
+    "participants": [
+      "Ashoka",
+      "Kalinga",
+      "Maurya empire"
+    ]
+  },
+  {
+    "id": "wd:Q717127",
+    "eventLabel": "Seven Enemy Offensives",
+    "startTime": "1941-09-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Wehrmacht",
+      "Yugoslav Partisans"
+    ]
+  },
+  {
+    "id": "wd:Q717373",
+    "eventLabel": "Japanese invasion of Taiwan",
+    "startTime": "1895-05-29T00:00:00Z",
+    "locations": [
+      "Taiwan Island"
+    ],
+    "participants": [
+      "Republic of Formosa",
+      "Empire of Japan"
+    ]
+  },
+  {
+    "id": "wd:Q720936",
+    "eventLabel": "Polish–Teutonic War of 1431–35",
+    "startTime": "1431-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Kingdom of Poland",
+      "Teutonic Order"
+    ]
+  },
+  {
+    "id": "wd:Q722041",
+    "eventLabel": "Ashanti–Akim–Akwapim War",
+    "startTime": "1814-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Akuapem",
+      "Ashanti Empire",
+      "Akyem"
+    ]
+  },
+  {
+    "id": "wd:Q722047",
+    "eventLabel": "Ashanti–Fante War",
+    "startTime": "1806-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Ashanti Empire",
+      "Kingdom of Holland",
+      "Fante Confederacy"
+    ]
+  },
+  {
+    "id": "wd:Q722713",
+    "eventLabel": "Portuguese-Turkish War",
+    "startTime": "1509-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Portuguese Empire",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q727922",
+    "eventLabel": "Cologne Diocesan Feud",
+    "startTime": "1473-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Duchy of Burgundy",
+      "Ruprecht of the Palatinate",
+      "Roman Catholic Archdiocese of Cologne",
+      "Holy Roman Empire",
+      "Landstände"
+    ]
+  },
+  {
+    "id": "wd:Q735349",
+    "eventLabel": "Colonization of Siberia",
+    "startTime": "1580-07-01T00:00:00Z",
+    "locations": [
+      "Siberia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q736268",
+    "eventLabel": "Finnish War",
+    "startTime": "1808-02-21T00:00:00Z",
+    "locations": [
+      "Finland"
+    ],
+    "participants": [
+      "Russian Empire",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q737907",
+    "eventLabel": "Latin War",
+    "startTime": "-0340-01-01T00:00:00Z",
+    "locations": [
+      "Latium",
+      "Old Latium"
+    ],
+    "participants": [
+      "Roman Republic",
+      "Ancient Rome",
+      "Sidicini",
+      "Samnites",
+      "Latin League",
+      "Volsci",
+      "Latins",
+      "Aurunci",
+      "Campanians"
+    ]
+  },
+  {
+    "id": "wd:Q738787",
+    "eventLabel": "Lelantine War",
+    "startTime": "-0709-01-01T00:00:00Z",
+    "locations": [
+      "Euboea"
+    ],
+    "participants": [
+      "Eretria",
+      "Q200133"
+    ]
+  },
+  {
+    "id": "wd:Q739644",
+    "eventLabel": "Overland Campaign",
+    "startTime": "1864-05-04T00:00:00Z",
+    "locations": [
+      "Virginia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q740791",
+    "eventLabel": "Serbo-Bulgarian War",
+    "startTime": "1885-11-28T00:00:00Z",
+    "locations": [
+      "Balkans"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q742813",
+    "eventLabel": "Chincha Islands War",
+    "startTime": "1864-04-14T00:00:00Z",
+    "locations": [
+      "South America",
+      "Atlantic Ocean",
+      "South Pacific Ocean"
+    ],
+    "participants": [
+      "Bolivia",
+      "Peru",
+      "Ecuador",
+      "Chile",
+      "Kingdom of Spain"
+    ]
+  },
+  {
+    "id": "wd:Q743776",
+    "eventLabel": "First Peloponnesian War",
+    "startTime": "-0459-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q748780",
+    "eventLabel": "First Indochina War",
+    "startTime": "1946-12-19T00:00:00Z",
+    "locations": [
+      "French Indochina"
+    ],
+    "participants": [
+      "Kingdom of Laos",
+      "Khmer Issarak",
+      "French Fourth Republic",
+      "Vietnamese Independence League",
+      "State of Vietnam",
+      "Kingdom of Cambodia",
+      "Lao Issara"
+    ]
+  },
+  {
+    "id": "wd:Q749397",
+    "eventLabel": "Eastern Theater of the American Civil War",
+    "startTime": "1861-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q759988",
+    "eventLabel": "Zanj Rebellion",
+    "startTime": "0869-01-01T00:00:00Z",
+    "locations": [
+      "Mesopotamian Marshes",
+      "Ahvaz"
+    ],
+    "participants": [
+      "Bahila",
+      "Zanj",
+      "Banu Asad",
+      "Abbasid Caliphate",
+      "Banu Tamim"
+    ]
+  },
+  {
+    "id": "wd:Q762191",
+    "eventLabel": "Ottoman–Portuguese conflicts of 1538–1560",
+    "startTime": "1538-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Gujarat Sultanate",
+      "Ormus",
+      "Adal Sultanate",
+      "Ethiopian Empire",
+      "Portuguese Empire",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q765656",
+    "eventLabel": "Tarrantine War",
+    "startTime": "1607-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q686731",
+    "eventLabel": "Fraser Canyon War",
+    "startTime": "1858-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Colony of British Columbia",
+      "Nlaka'pamux"
+    ]
+  },
+  {
+    "id": "wd:Q687151",
+    "eventLabel": "Golub War",
+    "startTime": "1422-07-26T00:00:00Z",
+    "locations": [
+      "Chełmno Land"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q688308",
+    "eventLabel": "Swedish War of Liberation",
+    "startTime": "1521-01-01T00:00:00Z",
+    "locations": [
+      "Scandinavia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q690361",
+    "eventLabel": "Long War",
+    "startTime": "1593-07-29T00:00:00Z",
+    "locations": [
+      "Wallachia",
+      "Hungary",
+      "Balkans"
+    ],
+    "participants": [
+      "Order of Saint Stephen",
+      "Republic of Ragusa",
+      "Principality of Wallachia",
+      "Duchy of Savoy",
+      "Principality of Moldavia",
+      "Zaporozhian Cossacks",
+      "hajduk",
+      "Ottoman Empire",
+      "Hispanic Monarchy",
+      "Polish–Lithuanian Commonwealth",
+      "Crimean Khanate",
+      "Principality of Transylvania",
+      "Kingdom of Hungary",
+      "Duchy of Mantua",
+      "Nogai Horde",
+      "Papal States",
+      "Duchy of Ferrara",
+      "Kingdom of Croatia",
+      "Grand Duchy of Tuscany",
+      "Holy Roman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q692606",
+    "eventLabel": "War between Switzerland and the House of Habsburg",
+    "startTime": "1291-01-01T00:00:00Z",
+    "locations": [
+      "Switzerland"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q694835",
+    "eventLabel": "Seventh Ottoman–Venetian War",
+    "startTime": "1714-12-09T00:00:00Z",
+    "locations": [
+      "Peloponnese",
+      "Corfu",
+      "Dalmatia"
+    ],
+    "participants": [
+      "Republic of Venice",
+      "Ottoman Empire",
+      "Habsburg monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q696389",
+    "eventLabel": "Soviet–Japanese border conflicts",
+    "startTime": "1932-01-01T00:00:00Z",
+    "locations": [
+      "Northeast Asia"
+    ],
+    "participants": [
+      "Manchukuo",
+      "Soviet Union",
+      "Mongolian People's Republic",
+      "Empire of Japan"
+    ]
+  },
+  {
+    "id": "wd:Q696848",
+    "eventLabel": "Anglo-Iraqi War",
+    "startTime": "1941-05-02T00:00:00Z",
+    "locations": [
+      "Kingdom of Iraq"
+    ],
+    "participants": [
+      "Kingdom of Greece",
+      "United Kingdom",
+      "Kingdom of Italy",
+      "Nazi Germany",
+      "Australia",
+      "Kingdom of Iraq",
+      "Dominion of New Zealand",
+      "Abd al-Ilah"
+    ]
+  },
+  {
+    "id": "wd:Q698281",
+    "eventLabel": "Italian War of 1521–1526",
+    "startTime": "1521-01-01T00:00:00Z",
+    "locations": [
+      "Italy"
+    ],
+    "participants": [
+      "Kingdom of England",
+      "Spanish Empire",
+      "Holy Roman Empire",
+      "Kingdom of France",
+      "Papal States",
+      "Republic of Venice"
+    ]
+  },
+  {
+    "id": "wd:Q698312",
+    "eventLabel": "Aroostook War",
+    "startTime": "1838-01-01T00:00:00Z",
+    "locations": [
+      "Maine"
+    ],
+    "participants": [
+      "United Kingdom of Great Britain and Ireland",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q699511",
+    "eventLabel": "Italian Campaign of 1796-1797",
+    "startTime": "1796-03-27T00:00:00Z",
+    "locations": [
+      "Northern Italy"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q699602",
+    "eventLabel": "Cretan War of 1645-1669",
+    "startTime": "1645-06-23T00:00:00Z",
+    "locations": [
+      "Aegean Sea",
+      "Crete",
+      "Dalmatia"
+    ],
+    "participants": [
+      "Republic of Venice"
+    ]
+  },
+  {
+    "id": "wd:Q1773263",
+    "eventLabel": "Mainz-Hessian War",
+    "startTime": "1427-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1780850",
+    "eventLabel": "Swedish-Norwegian War 1814",
+    "startTime": "1814-07-26T00:00:00Z",
+    "locations": [
+      "Kingdom of Norway"
+    ],
+    "participants": [
+      "Kingdom of Norway",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q1790268",
+    "eventLabel": "Roman–Parthian War of 161–166",
+    "startTime": "0161-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Armenia"
+    ],
+    "participants": [
+      "Parthian Empire",
+      "Ancient Rome"
+    ]
+  },
+  {
+    "id": "wd:Q1791222",
+    "eventLabel": "War of the Cow",
+    "startTime": "1272-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Prince-Bishopric of Liège",
+      "County of Namur"
+    ]
+  },
+  {
+    "id": "wd:Q1805364",
+    "eventLabel": "Franco–Lombard War of 773–774",
+    "startTime": "0773-01-01T00:00:00Z",
+    "locations": [
+      "Italian Peninsula"
+    ],
+    "participants": [
+      "Francia",
+      "Kingdom of the Lombards"
+    ]
+  },
+  {
+    "id": "wd:Q1809288",
+    "eventLabel": "Ottoman-Saudi War",
+    "startTime": "1811-08-01T00:00:00Z",
+    "locations": [
+      "Arabian Peninsula"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1814745",
+    "eventLabel": "Eelam War I",
+    "startTime": "1983-07-23T00:00:00Z",
+    "locations": [
+      "Sri Lanka"
+    ],
+    "participants": [
+      "Sri Lanka",
+      "Liberation Tigers of Tamil Eelam"
+    ]
+  },
+  {
+    "id": "wd:Q1837308",
+    "eventLabel": "Rus'–Byzantine War of 941–944",
+    "startTime": "0941-01-01T00:00:00Z",
+    "locations": [
+      "Constantinople"
+    ],
+    "participants": [
+      "Kievan Rus'",
+      "Byzantine Empire"
+    ]
+  },
+  {
+    "id": "wd:Q1849379",
+    "eventLabel": "Travancore–Dutch War",
+    "startTime": "1739-11-12T00:00:00Z",
+    "locations": [
+      "Kerala"
+    ],
+    "participants": [
+      "Kingdom of Thiruvithamkoor",
+      "Dutch East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q1851858",
+    "eventLabel": "Dakota War of 1862",
+    "startTime": "1862-08-17T00:00:00Z",
+    "locations": [
+      "Dakota Territory",
+      "Minnesota"
+    ],
+    "participants": [
+      "Dakota people",
+      "United States"
+    ]
+  },
+  {
+    "id": "wd:Q1859103",
+    "eventLabel": "Georgian–Armenian War",
+    "startTime": "1918-12-07T00:00:00Z",
+    "locations": [
+      "Borchaly Uyezd"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1891008",
+    "eventLabel": "Sand War",
+    "startTime": "1963-09-25T00:00:00Z",
+    "locations": [
+      "Tindouf Province"
+    ],
+    "participants": [
+      "United Arab Republic",
+      "Cuba",
+      "France",
+      "Algeria",
+      "Morocco"
+    ]
+  },
+  {
+    "id": "wd:Q1922071",
+    "eventLabel": "Indo-Pakistani War of 1971",
+    "startTime": "1971-12-03T00:00:00Z",
+    "locations": [
+      "Bay of Bengal",
+      "Arabian Sea",
+      "Indo-Bangladesh enclaves",
+      "India–Pakistan border",
+      "Bangladesh–India border",
+      "Line of Control"
+    ],
+    "participants": [
+      "Pakistan",
+      "India"
+    ]
+  },
+  {
+    "id": "wd:Q1925514",
+    "eventLabel": "Third War of the Diadochi",
+    "startTime": "-0313-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Antipatrid dynasty",
+      "Antigonid dynasty",
+      "Ptolemaic dynasty"
+    ]
+  },
+  {
+    "id": "wd:Q1933729",
+    "eventLabel": "Polish–Czechoslovak War",
+    "startTime": "1919-01-23T00:00:00Z",
+    "locations": [
+      "Cieszyn Silesia"
+    ],
+    "participants": [
+      "First Czechoslovak Republic",
+      "Second Polish Republic"
+    ]
+  },
+  {
+    "id": "wd:Q1936011",
+    "eventLabel": "Cold War (1962–1979)",
+    "startTime": "1962-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1949299",
+    "eventLabel": "Russo-Kazan Wars",
+    "startTime": "1438-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Grand Principality of Moscow",
+      "Khanate of Qazan"
+    ]
+  },
+  {
+    "id": "wd:Q1957205",
+    "eventLabel": "Donia War",
+    "startTime": "1458-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1962709",
+    "eventLabel": "Ingrian War",
+    "startTime": "1610-01-01T00:00:00Z",
+    "locations": [
+      "Russia"
+    ],
+    "participants": [
+      "Swedish Empire",
+      "Tsardom of Russia"
+    ]
+  },
+  {
+    "id": "wd:Q1966558",
+    "eventLabel": "Saltpeter War",
+    "startTime": "1480-01-01T00:00:00Z",
+    "locations": [
+      "Mesoamerica"
+    ],
+    "participants": [
+      "Lordship of Tonalá",
+      "Lordship of Autlán",
+      "Tapalpa",
+      "Tarascan State",
+      "Kingdom of Colliman",
+      "Kingdom of Xalisco",
+      "Lordship of Etzatlán",
+      "Sayula",
+      "Lordship of Coinan"
+    ]
+  },
+  {
+    "id": "wd:Q1967193",
+    "eventLabel": "Second conflict in the Goryeo–Khitan War",
+    "startTime": "1010-01-01T00:00:00Z",
+    "locations": [
+      "Korean Peninsula"
+    ],
+    "participants": [
+      "Liao dynasty",
+      "Goryeo"
+    ]
+  },
+  {
+    "id": "wd:Q1967504",
+    "eventLabel": "Third conflict in the Goryeo–Khitan War",
+    "startTime": "1018-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1972316",
+    "eventLabel": "Gran Colombia–Peru War",
+    "startTime": "1828-05-20T00:00:00Z",
+    "locations": [
+      "Pacific Ocean",
+      "Guayaquil Department",
+      "South District",
+      "Azuay Department"
+    ],
+    "participants": [
+      "Peru",
+      "Gran Colombia"
+    ]
+  },
+  {
+    "id": "wd:Q1991457",
+    "eventLabel": "Baussenque Wars",
+    "startTime": "1144-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1991765",
+    "eventLabel": "Second Mithridatic War",
+    "startTime": "-0082-01-01T00:00:00Z",
+    "locations": [
+      "Anatolia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1993848",
+    "eventLabel": "South African Border War",
+    "startTime": "1966-08-26T00:00:00Z",
+    "locations": [
+      "Namibia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q1997806",
+    "eventLabel": "North German Margrave War",
+    "startTime": "1308-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Teutonic Order",
+      "House of Griffins",
+      "Kingdom of Denmark",
+      "Rostock",
+      "House of Mecklenburg",
+      "Margraviate of Brandenburg",
+      "Wismar",
+      "Stralsund"
+    ]
+  },
+  {
+    "id": "wd:Q2001528",
+    "eventLabel": "Nepalese-Tibetan War",
+    "startTime": "1855-04-01T00:00:00Z",
+    "locations": [
+      "Tibet"
+    ],
+    "participants": [
+      "Gambhir Singh Rayamajhi",
+      "Kingdom of Nepal",
+      "Tibet"
+    ]
+  },
+  {
+    "id": "wd:Q2015687",
+    "eventLabel": "Armenian–Azerbaijani War",
+    "startTime": "1918-03-30T00:00:00Z",
+    "locations": [
+      "Azerbaijan",
+      "Armenia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q2032554",
+    "eventLabel": "Second Melillan campaign",
+    "startTime": "1909-07-09T00:00:00Z",
+    "locations": [
+      "Rif"
+    ],
+    "participants": [
+      "Spain under the Restoration",
+      "Riffian people"
+    ]
+  },
+  {
+    "id": "wd:Q2038126",
+    "eventLabel": "Tuscarora War",
+    "startTime": "1711-09-10T00:00:00Z",
+    "locations": [
+      "Eastern North Carolina"
+    ],
+    "participants": [
+      "Province of South Carolina",
+      "Kingdom of Great Britain",
+      "Tuscarora Nation",
+      "Province of North Carolina"
+    ]
+  },
+  {
+    "id": "wd:Q2040276",
+    "eventLabel": "Great Frisian War",
+    "startTime": "1413-01-01T00:00:00Z",
+    "locations": [
+      "Frisia"
+    ],
+    "participants": [
+      "tom Brok",
+      "Van Heeckeren",
+      "Vetkopers and Schieringers",
+      "van Bronckhorst"
+    ]
+  },
+  {
+    "id": "wd:Q2045508",
+    "eventLabel": "Java War of 1825-1830",
+    "startTime": "1825-01-01T00:00:00Z",
+    "locations": [],
+    "participants": [
+      "Javanese",
+      "Dutch Empire"
+    ]
+  },
+  {
+    "id": "wd:Q2060306",
+    "eventLabel": "Red Cloud's War",
+    "startTime": "1866-01-01T00:00:00Z",
+    "locations": [
+      "Bighorn River",
+      "Bozeman Trail",
+      "Powder River Country"
+    ],
+    "participants": [
+      "Sioux",
+      "United States",
+      "Cheyennes",
+      "Lakota people",
+      "Red Cloud",
+      "Arapaho people",
+      "Crazy Horse"
+    ]
+  },
+  {
+    "id": "wd:Q2071183",
+    "eventLabel": "First Münster War",
+    "startTime": "1665-09-23T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q2073517",
+    "eventLabel": "War against Nabis",
+    "startTime": "-0194-01-01T00:00:00Z",
+    "locations": [
+      "Laconia prefecture"
+    ],
+    "participants": [
+      "Aetolian League",
+      "Ancient Rome",
+      "Rhodes",
+      "Argos",
+      "Achaean League",
+      "Pergamon",
+      "Macedonia",
+      "Sparta"
+    ]
+  },
+  {
+    "id": "wd:Q2075775",
+    "eventLabel": "Second Messenian War",
+    "startTime": "-0684-01-01T00:00:00Z",
+    "locations": [
+      "Peloponnese"
+    ],
+    "participants": [
+      "Ancient Corinth",
+      "Messenia",
+      "Ancient Elis",
+      "Lepreon",
+      "Sparta",
+      "Sicyon",
+      "Q189901",
+      "Arcadia"
+    ]
+  },
+  {
+    "id": "wd:Q2078442",
+    "eventLabel": "Second Dacian War",
+    "startTime": "0105-01-01T00:00:00Z",
+    "locations": [
+      "Dacia"
+    ],
+    "participants": [
+      "Dacia",
+      "Roxolani",
+      "Iazyges",
+      "Roman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q2082222",
+    "eventLabel": "Lazic War",
+    "startTime": "0541-01-01T00:00:00Z",
+    "locations": [
+      "Colchis"
+    ],
+    "participants": [
+      "Sasanian Empire",
+      "Lazica",
+      "Byzantine Empire",
+      "Sabir people"
+    ]
+  },
+  {
+    "id": "wd:Q2090475",
+    "eventLabel": "Second Franco-Dahomean War",
+    "startTime": "1892-07-04T00:00:00Z",
+    "locations": [
+      "Ouémé Department"
+    ],
+    "participants": [
+      "Dahomey",
+      "French Third Republic"
+    ]
+  },
+  {
+    "id": "wd:Q2092093",
+    "eventLabel": "Mongol invasions and conquests",
+    "startTime": "1206-01-01T00:00:00Z",
+    "locations": [
+      "Eurasia"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q2092939",
+    "eventLabel": "First Franco-Dahomean War",
+    "startTime": "1890-02-21T00:00:00Z",
+    "locations": [
+      "Ouémé Department"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q2096286",
+    "eventLabel": "Theater War",
+    "startTime": "1788-09-24T00:00:00Z",
+    "locations": [
+      "Sweden"
+    ],
+    "participants": [
+      "Denmark–Norway",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "wd:Q2109300",
+    "eventLabel": "Prussian invasion of Holland",
+    "startTime": "1787-09-13T00:00:00Z",
+    "locations": [
+      "Dutch Republic"
+    ],
+    "participants": [
+      "Orangism",
+      "Patriots",
+      "States of Holland and West Friesland",
+      "Kingdom of Prussia"
+    ]
+  },
+  {
+    "id": "wd:Q2117576",
+    "eventLabel": "Puget Sound War",
+    "startTime": "1855-01-01T00:00:00Z",
+    "locations": [
+      "Washington Territory"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q118315842",
+    "eventLabel": "Vai War",
+    "startTime": "1839-08-10T00:00:00Z",
+    "locations": [
+      "Futuna"
+    ],
+    "participants": [
+      "Sigave",
+      "Alo"
+    ]
+  },
+  {
+    "id": "wd:Q118929717",
+    "eventLabel": "Habsburg–Ottoman war of 1551–1562",
+    "startTime": "1551-01-01T00:00:00Z",
+    "locations": [
+      "Eastern Hungarian Kingdom",
+      "Mediterranean Sea"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q118929718",
+    "eventLabel": "Ottoman–Spanish War",
+    "startTime": "1515-01-01T00:00:00Z",
+    "locations": [
+      "Mediterranean Sea"
+    ],
+    "participants": [
+      "Duchy of Savoy",
+      "Republic of Florence",
+      "Republic of Genoa",
+      "Hafsid dynasty",
+      "Ottoman Empire",
+      "Kingdom of France",
+      "Papal States",
+      "Knights Hospitaller",
+      "Hispanic Monarchy"
+    ]
+  },
+  {
+    "id": "wd:Q118946350",
+    "eventLabel": "Austro–Turkish War of 1737-1739",
+    "startTime": "1737-07-12T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q118956301",
+    "eventLabel": "Hungarian–Ottoman War",
+    "startTime": "1454-01-01T00:00:00Z",
+    "locations": [
+      "Principality of Moldavia",
+      "Kingdom of Bosnia",
+      "Slavonia",
+      "Serbian Despotate",
+      "Principality of Wallachia"
+    ],
+    "participants": [
+      "Principality of Wallachia",
+      "Kingdom of Hungary",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q118956745",
+    "eventLabel": "Hungarian–Ottoman War",
+    "startTime": "1444-01-01T00:00:00Z",
+    "locations": [
+      "Serbian Despotate",
+      "Principality of Wallachia",
+      "Ottoman Bulgaria"
+    ],
+    "participants": [
+      "Kingdom of Hungary",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q118957424",
+    "eventLabel": "Franco-Turkish War",
+    "startTime": "1798-01-01T00:00:00Z",
+    "locations": [
+      "Egypt eyalet",
+      "Mediterranean Sea",
+      "Ottoman Syria"
+    ],
+    "participants": [
+      "French First Republic",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q119166205",
+    "eventLabel": "Hungarian–Ottoman War",
+    "startTime": "1492-01-01T00:00:00Z",
+    "locations": [
+      "Serbian Despotate",
+      "Croatia in personal union with Hungary"
+    ],
+    "participants": [
+      "Kingdom of Hungary",
+      "Ottoman Empire"
+    ]
+  },
+  {
+    "id": "wd:Q119443120",
+    "eventLabel": "Hungarian–Ottoman War",
+    "startTime": "1426-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Bosnia",
+      "Slavonia",
+      "Serbian Despotate",
+      "Principality of Wallachia",
+      "Ottoman Bulgaria"
+    ],
+    "participants": [
+      "Kingdom of Bosnia",
+      "Grand Duchy of Lithuania",
+      "Kingdom of Hungary",
+      "Ottoman Empire",
+      "Serbian Despotate",
+      "Principality of Wallachia"
+    ]
+  },
+  {
+    "id": "wd:Q119702612",
+    "eventLabel": "Albanian-Epirote War of 1367-1370",
+    "startTime": "1367-01-01T00:00:00Z",
+    "locations": [
+      "Ioannina"
+    ],
+    "participants": [
+      "Despotate of Epirus",
+      "Despotate of Arta"
+    ]
+  },
+  {
+    "id": "wd:Q119717152",
+    "eventLabel": "Ava–Hanthawaddy War",
+    "startTime": "1385-12-01T00:00:00Z",
+    "locations": [
+      "Lower Burma"
+    ],
+    "participants": [
+      "Hanthawaddy Kingdom",
+      "Ava Kingdom"
+    ]
+  },
+  {
+    "id": "wd:Q119873109",
+    "eventLabel": "Albanian-Epirote War of 1374-1375",
+    "startTime": "1374-01-01T00:00:00Z",
+    "locations": [
+      "Epirus"
+    ],
+    "participants": [
+      "Despotate of Epirus",
+      "Despotate of Arta"
+    ]
+  },
+  {
+    "id": "wd:Q119873215",
+    "eventLabel": "Albanian-Epirote War of 1359",
+    "startTime": "1358-01-01T00:00:00Z",
+    "locations": [
+      "Epirus"
+    ],
+    "participants": [
+      "Despotate of Epirus",
+      "Despotate of Arta"
+    ]
+  },
+  {
+    "id": "wd:Q119932361",
+    "eventLabel": "Albanian-Epirote War of 1381-1384",
+    "startTime": "1381-01-01T00:00:00Z",
+    "locations": [
+      "Epirus"
+    ],
+    "participants": [
+      "Despotate of Epirus",
+      "Despotate of Arta"
+    ]
+  },
+  {
+    "id": "wd:Q119932617",
+    "eventLabel": "Logan's War",
+    "startTime": "1774-01-01T00:00:00Z",
+    "locations": [
+      "Ohio River"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q120737792",
+    "eventLabel": "Narragansett-Montaukett War",
+    "startTime": "1653-01-01T00:00:00Z",
+    "locations": [
+      "Long Island"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q120801227",
+    "eventLabel": "Belgian–Dutch War",
+    "startTime": "1830-08-25T00:00:00Z",
+    "locations": [
+      "Belgium"
+    ],
+    "participants": [
+      "United Kingdom of the Netherlands",
+      "July Monarchy",
+      "Belgium"
+    ]
+  },
+  {
+    "id": "wd:Q121010008",
+    "eventLabel": "Gothic War of 458",
+    "startTime": "0458-01-01T00:00:00Z",
+    "locations": [],
+    "participants": []
+  },
+  {
+    "id": "wd:Q121027500",
+    "eventLabel": "Maratha–Portuguese War",
+    "startTime": "1729-05-01T00:00:00Z",
+    "locations": [
+      "Konkan"
+    ],
+    "participants": [
+      "Maratha Empire",
+      "Portuguese Empire"
+    ]
+  },
+  {
+    "id": "wd:Q121133266",
+    "eventLabel": "Mughal War of Succession",
+    "startTime": "1658-01-01T00:00:00Z",
+    "locations": [
+      "South Asia"
+    ],
+    "participants": [
+      "Aurangzeb",
+      "Murad Bakhsh",
+      "Shah Shuja",
+      "Dara Shikoh"
+    ]
+  },
+  {
+    "id": "wd:Q121335815",
+    "eventLabel": "Dutch-Barbary War",
+    "startTime": "1618-01-01T00:00:00Z",
+    "locations": [
+      "Mediterranean Sea"
+    ],
+    "participants": [
+      "Tunis eyalet",
+      "Regency of Algiers",
+      "Dutch Republic"
+    ]
+  },
+  {
+    "id": "wd:Q194378",
+    "eventLabel": "Third Servile War",
+    "startTime": "-0072-01-01T00:00:00Z",
+    "locations": [
+      "Italian Peninsula"
+    ],
+    "participants": [
+      "Spartacus",
+      "Oenomaus",
+      "Ancient Rome",
+      "Ganicus",
+      "Crixus"
+    ]
+  },
+  {
+    "id": "wd:Q195378",
+    "eventLabel": "Anglo-Nepalese War",
+    "startTime": "1814-01-01T00:00:00Z",
+    "locations": [
+      "Kingdom of Nepal"
+    ],
+    "participants": [
+      "Garhwal Kingdom",
+      "Kingdom of Nepal",
+      "Patiala State",
+      "Kingdom of Sikkim",
+      "East India Company"
+    ]
+  },
+  {
+    "id": "wd:Q195983",
+    "eventLabel": "Franco-Flemish War",
+    "startTime": "1297-01-01T00:00:00Z",
+    "locations": [
+      "County of Flanders"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wd:Q196409",
+    "eventLabel": "Livonian Crusade",
+    "startTime": "1198-07-31T00:00:00Z",
+    "locations": [
+      "Latvia",
+      "Estonia"
+    ],
+    "participants": [
+      "Latgalians",
+      "Semigallians",
+      "Curonians",
+      "Sweden",
+      "Livonian Order",
+      "Estonians",
+      "Selonians",
+      "Livonian Brothers of the Sword",
+      "Denmark",
+      "Livonians",
+      "Crusades"
+    ]
+  },
+  {
+    "id": "wd:Q202161",
+    "eventLabel": "Gallic War",
+    "startTime": "-0057-01-01T00:00:00Z",
+    "locations": [
+      "Gaul"
+    ],
+    "participants": [
+      "Ancient Rome",
+      "Celtic Britons",
+      "Germanic people",
+      "Gauls",
+      "Iberians",
+      "Aquitani",
+      "Belgae"
+    ]
+  },
+  {
+    "id": "wd:Q202465",
+    "eventLabel": "Uganda–Tanzania War",
+    "startTime": "1978-10-09T00:00:00Z",
+    "locations": [
+      "Uganda"
+    ],
+    "participants": [
+      "history of Libya under Muammar Gaddafi",
+      "Tanzania",
+      "Uganda",
+      "Uganda National Liberation Front",
+      "Palestine Liberation Organization",
+      "People's Republic of Mozambique"
+    ]
+  }
+]
